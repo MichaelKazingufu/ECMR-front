@@ -1,0 +1,12 @@
+export enum OrderStatus {
+    AWAITING = 4,
+    ACCEPTED = 5,
+    ARRIVED = 6,
+    PENDING = 7,
+    AWAITING_CUSTOMER_CONFIRMATION = 8,
+    AWAITING_PAYMENT = 9,
+    PAID = 10,
+    COMPLETED = 11,
+    DISPUTED = 12,
+    CANCELLED = 13
+}
