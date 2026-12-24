@@ -21,6 +21,17 @@ export function getPages(locale: string): Record<string, PageDef> {
 
 export const pageKeys = () => Object.keys(pagesFr).filter((k) => !k.startsWith("_"));
 export const labelOf = (p?: PageDef) => p?.crumb ?? p?.hero.title ?? "";
+export const pageCrumbs = (pages: Record<string, PageDef>, key: string, aidLabel: string) => {
+  const segments = key.split("/");
+  return segments.map((segment, index) => {
+    const path = segments.slice(0, index + 1).join("/");
+    if (path === "aide") return { label: aidLabel, href: "/aide" };
+    return {
+      label: labelOf(pages[path]) || segment,
+      href: index < segments.length - 1 && pages[path] ? `/${path}` : undefined,
+    };
+  });
+};
 
 /** Vrai quand la page « direct » déclare une diffusion en cours (status: "live"). */
 export const liveNow = (pages: Record<string, PageDef>) => !!pages.direct?.blocks.some((b) => b.type === "live" && b.status === "live");

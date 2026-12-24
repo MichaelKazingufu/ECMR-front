@@ -25,15 +25,18 @@ Mentions légales · Conditions · Confidentialité · Plan du site · page 404 
 
 ## Modifier le contenu
 
-- **Textes des pages** : `messages/pages.json` (français). Chaque page = un titre d’en-tête + une liste de blocs
-  (`prose`, `cards`, `collection`, `stats`, `steps`, `split`, `timeline`, `quote`, `downloads`, `gallery`, `faq`, `form`, `cta`, `image`).
-  Réordonner, ajouter ou supprimer un bloc suffit à changer une page.
-- **Nouvelle page** : ajouter une entrée dans `pages.json` (la clé est l’URL, ex. `"emploi"`), elle apparaît
-  automatiquement dans le sitemap. Pour l’afficher dans les menus : `src/lib/nav.ts`.
-- **Nouvelle histoire / actualité / axe** : copier une entrée existante (`"collection": "stories"`, `"news"` ou `"axes"`) ;
-  elle rejoint seule les listes et l’accueil.
-- **Anglais** : `messages/pages.en.json` (vide pour l’instant, l’anglais reprend le français). Y mettre uniquement
-  les textes traduits, avec la même structure. Textes d’interface : `messages/en.json`.
+- **Textes des pages** : `messages/pages.json` (français) et `messages/pages.en.json` (anglais). Les composants de
+  route définissent la composition JSX et lisent les textes de leur page dans ces fichiers. Pour ajouter, supprimer
+  ou réordonner une section, modifier le composant de la route concernée ; les traductions restent dans les JSON.
+- **Nouvelle page** : ajouter ses textes dans `messages/pages.json`, puis créer
+  `src/app/[locale]/<route>/page.tsx`. Chaque route définit elle-même son JSX et sa composition visuelle ; les
+  composants de `src/components/pages/PagePrimitives.tsx` ne sont que des éléments visuels simples à composer.
+  Pour les sous-routes, créer un dossier et une page dédiés. Chaque fichier de route déclare la clé de contenu ;
+  les pages sont alors ajoutées au sitemap. Pour l’afficher dans les menus : `src/lib/nav.ts`.
+- **Nouvelle histoire / actualité / axe** : ajouter les textes et créer une page de route dédiée, comme pour toute
+  autre page. Les six axes actuels ont chacun leur propre dossier sous `src/app/[locale]/programme/`.
+- **Anglais** : `messages/pages.en.json` (vide pour l’instant, l’anglais reprend le français). Y mettre les textes
+  traduits. Textes d’interface : `messages/en.json`.
 - **Images** : toutes les images sont des SVG fictifs dans `public/images/` (nom = clé, ex. `story-1`).
   Pour en remplacer une : déposer `public/images/story-1.jpg` puis déclarer `"story-1": "/images/story-1.jpg"`
   dans `src/lib/images.ts`. Formats conseillés : 1600×900 (paysage), 800×1000 (portraits), 800×400 (logos).
