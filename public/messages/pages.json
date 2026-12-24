@@ -1,0 +1,1461 @@
+{
+ "_home": {
+  "blocks": [
+   {
+    "type": "collection",
+    "name": "stories",
+    "limit": 3,
+    "title": "Les voix de ceux qui continuent d’informer",
+    "text": "Portraits, témoignages et reportages de journalistes et de médias de l’Est de la RDC.",
+    "tone": "soft",
+    "seeAll": "/histoires"
+   },
+   {
+    "type": "collection",
+    "name": "news",
+    "limit": 3,
+    "title": "Actualités du programme",
+    "seeAll": "/actualites"
+   }
+  ]
+ },
+ "a-propos": {
+  "crumb": "À propos",
+  "hero": {
+   "eyebrow": "Qui sommes-nous",
+   "title": "Une solidarité internationale pour ceux qui nous informent",
+   "text": "Mobilisation pour la relance, la reconstruction et la résilience des journalistes et des médias de l’Est de la RDC.",
+   "image": "hero-about"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Notre mission",
+    "text": "Nous soutenons la relance, la reconstruction et la résilience des médias et des professionnels de l’information affectés par le conflit armé et la crise humanitaire dans l’Est de la RDC.",
+    "bullets": [
+     "Protéger les personnes",
+     "Remettre les médias en marche",
+     "Faire entendre leur cause dans le monde"
+    ],
+    "image": "about-1"
+   },
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 4,
+    "tone": "soft",
+    "title": "Nos valeurs",
+    "items": [
+     {
+      "title": "Solidarité",
+      "text": "Agir ensemble, au plus près des besoins.",
+      "tag": "1"
+     },
+     {
+      "title": "Protection",
+      "text": "La sécurité des personnes passe avant tout.",
+      "tag": "2"
+     },
+     {
+      "title": "Indépendance",
+      "text": "Défendre une information libre et fiable.",
+      "tag": "3"
+     },
+     {
+      "title": "Transparence",
+      "text": "Rendre compte de chaque soutien reçu.",
+      "tag": "4"
+     }
+    ]
+   },
+   {
+    "type": "timeline",
+    "title": "Notre parcours",
+    "items": [
+     {
+      "year": "Étape 1",
+      "title": "Un constat",
+      "text": "Des rédactions dépouillées, des journalistes déplacés, des radios réduites au silence."
+     },
+     {
+      "year": "Étape 2",
+      "title": "Un programme",
+      "text": "Création d’une réponse en six axes, portée par Media for Development."
+     },
+     {
+      "year": "Étape 3",
+      "title": "Une mobilisation",
+      "text": "Appel aux bailleurs, partenaires et citoyens pour soutenir les médias."
+     }
+    ]
+   },
+   {
+    "type": "split",
+    "reverse": true,
+    "title": "Un programme porté par Media for Development",
+    "text": "Media for Development mobilise la solidarité internationale en faveur des journalistes et des médias de l’Est de la RDC.",
+    "image": "about-2",
+    "href": "/contact",
+    "label": "Nous contacter"
+   },
+   {
+    "type": "quote",
+    "text": "Sans journalistes, il n’y a plus d’information libre.",
+    "author": "Eastern Congo Media Relief"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "programme": {
+  "crumb": "Programme",
+  "hero": {
+   "eyebrow": "Le programme",
+   "title": "Une réponse en six axes, de l’urgence au plaidoyer",
+   "text": "Protéger les personnes, remettre les médias en marche, former, rendre les rédactions durables et faire entendre leur cause.",
+   "image": "hero-programme"
+  },
+  "blocks": [
+   {
+    "type": "collection",
+    "name": "axes",
+    "cols": 3,
+    "title": "Nos six axes d’action"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Comment ça marche",
+    "items": [
+     {
+      "title": "Une demande",
+      "text": "Un journaliste ou un média nous contacte en toute confidentialité."
+     },
+     {
+      "title": "Une évaluation",
+      "text": "Nous analysons le besoin et la situation de sécurité."
+     },
+     {
+      "title": "Un soutien",
+      "text": "Aide, équipement, formation ou accompagnement."
+     },
+     {
+      "title": "Un suivi",
+      "text": "Nous mesurons l’effet et rendons compte aux donateurs."
+     }
+    ],
+    "cols": 4
+   },
+   {
+    "type": "cta",
+    "title": "Vous êtes journaliste ou responsable de média ?",
+    "text": "Votre demande est confidentielle et ne nécessite aucun compte.",
+    "label": "Demander une aide",
+    "href": "/aide"
+   }
+  ]
+ },
+ "programme/urgence": {
+  "crumb": "Assistance d’urgence",
+  "collection": "axes",
+  "card": {
+   "title": "Assistance d’urgence",
+   "text": "Aide immédiate aux journalistes déplacés ou menacés.",
+   "image": "axe-1",
+   "tag": "Axe 1"
+  },
+  "hero": {
+   "eyebrow": "Axe 1 sur 6",
+   "title": "Assistance d’urgence",
+   "text": "Aide immédiate aux journalistes déplacés ou menacés.",
+   "image": "axe-1"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Ce que nous faisons",
+    "text": "Nous apportons une aide immédiate aux journalistes déplacés ou menacés : soutien financier et logistique, hébergement temporaire, déplacement sécurisé et orientation vers les services d’appui.",
+    "bullets": [
+     "Aide financière et logistique d’urgence",
+     "Hébergement temporaire et déplacement sécurisé",
+     "Accompagnement vers les services de soutien"
+    ],
+    "image": "axe-1b"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Nos activités",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Évaluation rapide des besoins",
+      "text": "Recensement des besoins immédiats et de la situation de sécurité de la personne ou du média."
+     },
+     {
+      "title": "Aide ponctuelle",
+      "text": "Soutien financier ou logistique adapté à l’urgence : transport, hébergement, subsistance."
+     },
+     {
+      "title": "Orientation vers des partenaires",
+      "text": "Mise en relation avec des organisations spécialisées selon les besoins identifiés."
+     }
+    ]
+   },
+   {
+    "type": "collection",
+    "name": "axes",
+    "exclude": "programme/urgence",
+    "limit": 3,
+    "title": "Les autres axes d’action"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "programme/relevement": {
+  "crumb": "Relèvement des médias",
+  "collection": "axes",
+  "card": {
+   "title": "Relèvement des médias",
+   "text": "Remplacement d’équipements et relance des radios et rédactions.",
+   "image": "axe-2",
+   "tag": "Axe 2"
+  },
+  "hero": {
+   "eyebrow": "Axe 2 sur 6",
+   "title": "Relèvement des médias",
+   "text": "Remplacement d’équipements et relance des radios et rédactions.",
+   "image": "axe-2"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Ce que nous faisons",
+    "text": "Nous remplaçons le matériel perdu ou détruit et appuyons la remise en service des radios et des rédactions, du studio à l’antenne.",
+    "bullets": [
+     "Équipements de reportage et de diffusion",
+     "Réhabilitation de studios et locaux",
+     "Relance de radios communautaires"
+    ],
+    "image": "axe-2b"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Nos activités",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Inventaire du matériel perdu",
+      "text": "Recensement du matériel volé, détruit ou endommagé et des priorités de remplacement."
+     },
+     {
+      "title": "Achat et distribution",
+      "text": "Acquisition et remise de l’équipement de reportage et de diffusion nécessaire."
+     },
+     {
+      "title": "Remise en service des antennes",
+      "text": "Appui technique pour reprendre la diffusion des radios et des rédactions."
+     }
+    ]
+   },
+   {
+    "type": "collection",
+    "name": "axes",
+    "exclude": "programme/relevement",
+    "limit": 3,
+    "title": "Les autres axes d’action"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "programme/protection": {
+  "crumb": "Protection et sécurité",
+  "collection": "axes",
+  "card": {
+   "title": "Protection et sécurité",
+   "text": "Sécurité physique et numérique des professionnels exposés.",
+   "image": "axe-3",
+   "tag": "Axe 3"
+  },
+  "hero": {
+   "eyebrow": "Axe 3 sur 6",
+   "title": "Protection et sécurité",
+   "text": "Sécurité physique et numérique des professionnels exposés.",
+   "image": "axe-3"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Ce que nous faisons",
+    "text": "Nous renforçons la sécurité physique et numérique des journalistes et des équipes exposées, par la formation, des outils adaptés et des protocoles clairs.",
+    "bullets": [
+     "Formation à la sécurité numérique",
+     "Outils de communication chiffrée",
+     "Protocoles de sécurité pour les équipes"
+    ],
+    "image": "axe-3b"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Nos activités",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Audit de sécurité",
+      "text": "Analyse des risques physiques et numériques auxquels l’équipe est exposée."
+     },
+     {
+      "title": "Formation pratique",
+      "text": "Ateliers sur la sécurité numérique, la communication chiffrée et la protection des sources."
+     },
+     {
+      "title": "Suivi des cas sensibles",
+      "text": "Accompagnement confidentiel des situations à risque et orientation vers un soutien adapté."
+     }
+    ]
+   },
+   {
+    "type": "collection",
+    "name": "axes",
+    "exclude": "programme/protection",
+    "limit": 3,
+    "title": "Les autres axes d’action"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "programme/capacites": {
+  "crumb": "Renforcement des capacités",
+  "collection": "axes",
+  "card": {
+   "title": "Renforcement des capacités",
+   "text": "Formations en journalisme, vérification et outils numériques.",
+   "image": "axe-4",
+   "tag": "Axe 4"
+  },
+  "hero": {
+   "eyebrow": "Axe 4 sur 6",
+   "title": "Renforcement des capacités",
+   "text": "Formations en journalisme, vérification et outils numériques.",
+   "image": "axe-4"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Ce que nous faisons",
+    "text": "Nous proposons des formations en journalisme, en vérification des faits et en outils numériques, ainsi qu’un accompagnement entre pairs.",
+    "bullets": [
+     "Ateliers de journalisme et de vérification",
+     "Production multimédia et mobile",
+     "Mentorat entre pairs"
+    ],
+    "image": "axe-4b"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Nos activités",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Sessions en présentiel",
+      "text": "Ateliers pratiques de journalisme, de vérification et de production multimédia."
+     },
+     {
+      "title": "Modules en ligne",
+      "text": "Contenus à suivre à distance, à son rythme."
+     },
+     {
+      "title": "Ressources téléchargeables",
+      "text": "Guides et fiches pratiques en accès libre."
+     }
+    ]
+   },
+   {
+    "type": "collection",
+    "name": "axes",
+    "exclude": "programme/capacites",
+    "limit": 3,
+    "title": "Les autres axes d’action"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "programme/viabilite": {
+  "crumb": "Viabilité économique",
+  "collection": "axes",
+  "card": {
+   "title": "Viabilité économique",
+   "text": "Accompagner les médias vers des modèles durables.",
+   "image": "axe-5",
+   "tag": "Axe 5"
+  },
+  "hero": {
+   "eyebrow": "Axe 5 sur 6",
+   "title": "Viabilité économique",
+   "text": "Accompagner les médias vers des modèles durables.",
+   "image": "axe-5"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Ce que nous faisons",
+    "text": "Nous accompagnons les médias vers des modèles économiques plus solides : planification, diversification des revenus, gestion et outils numériques.",
+    "bullets": [
+     "Plans de développement des médias",
+     "Diversification des revenus",
+     "Gestion et outils numériques"
+    ],
+    "image": "axe-5b"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Nos activités",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Diagnostic économique",
+      "text": "Analyse de la situation financière et des sources de revenus du média."
+     },
+     {
+      "title": "Accompagnement personnalisé",
+      "text": "Appui à la définition d’un plan de développement adapté à chaque média."
+     },
+     {
+      "title": "Mise en relation avec des financeurs",
+      "text": "Présentation des médias à des fondations et à des bailleurs susceptibles de les soutenir."
+     }
+    ]
+   },
+   {
+    "type": "collection",
+    "name": "axes",
+    "exclude": "programme/viabilite",
+    "limit": 3,
+    "title": "Les autres axes d’action"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "programme/plaidoyer": {
+  "crumb": "Plaidoyer et solidarité",
+  "collection": "axes",
+  "card": {
+   "title": "Plaidoyer et solidarité",
+   "text": "Mobiliser l’attention et les ressources au niveau international.",
+   "image": "axe-6",
+   "tag": "Axe 6"
+  },
+  "hero": {
+   "eyebrow": "Axe 6 sur 6",
+   "title": "Plaidoyer et solidarité",
+   "text": "Mobiliser l’attention et les ressources au niveau international.",
+   "image": "axe-6"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Ce que nous faisons",
+    "text": "Nous faisons connaître la situation des journalistes et des médias de l’Est de la RDC auprès des institutions, des bailleurs et de la presse internationale, par des contenus et des rencontres.",
+    "bullets": [
+     "Documentaires et campagnes de sensibilisation",
+     "Dialogue avec les institutions et bailleurs",
+     "Réseau de solidarité de la presse internationale"
+    ],
+    "image": "axe-6b"
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Nos activités",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Production de contenus",
+      "text": "Documentaires, reportages et campagnes de sensibilisation."
+     },
+     {
+      "title": "Rencontres internationales",
+      "text": "Dialogue avec les institutions, les bailleurs et les organisations de défense de la liberté de la presse."
+     },
+     {
+      "title": "Veille et alertes",
+      "text": "Suivi de la situation des journalistes et diffusion d’alertes auprès des partenaires."
+     }
+    ]
+   },
+   {
+    "type": "collection",
+    "name": "axes",
+    "exclude": "programme/plaidoyer",
+    "limit": 3,
+    "title": "Les autres axes d’action"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "histoires": {
+  "crumb": "Histoires",
+  "hero": {
+   "eyebrow": "Histoires",
+   "title": "Les voix de ceux qui continuent d’informer",
+   "text": "Portraits, témoignages et reportages de journalistes et de médias de l’Est de la RDC.",
+   "image": "hero-stories"
+  },
+  "blocks": [
+   {
+    "type": "collection",
+    "name": "stories",
+    "cols": 3,
+    "empty": "Les premiers portraits et témoignages seront publiés prochainement, dans le respect de la sécurité des personnes concernées."
+   },
+   {
+    "type": "cta",
+    "title": "Vous avez une histoire à partager ?",
+    "text": "Écrivez-nous : nous en parlerons avec vous, dans le respect de votre sécurité.",
+    "label": "Nous contacter",
+    "href": "/contact"
+   }
+  ]
+ },
+ "actualites": {
+  "crumb": "Actualités",
+  "hero": {
+   "eyebrow": "Actualités",
+   "title": "Les dernières nouvelles du programme",
+   "text": "Annonces, activités, communiqués et rapports.",
+   "image": "hero-news"
+  },
+  "blocks": [
+   {
+    "type": "collection",
+    "name": "news",
+    "cols": 3,
+    "empty": "Les actualités du programme seront publiées ici : annonces, activités, communiqués et rapports."
+   },
+   {
+    "type": "form",
+    "kind": "newsletter",
+    "tone": "soft",
+    "title": "Recevoir les actualités",
+    "text": "Une lettre d’information régulière, sans spam."
+   }
+  ]
+ },
+ "ressources": {
+  "crumb": "Ressources",
+  "hero": {
+   "eyebrow": "Ressources",
+   "title": "Formations au journalisme professionnel",
+   "text": "Des ressources gratuites pour aider les journalistes et les professionnels des médias à se former et à travailler en sécurité.",
+   "image": "hero-resources"
+  },
+  "blocks": [
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 4,
+    "title": "Par thème",
+    "items": [
+     {
+      "title": "Sécurité numérique",
+      "text": "Protéger ses communications et ses sources.",
+      "tag": "1"
+     },
+     {
+      "title": "Formations",
+      "text": "Journalisme, vérification, production mobile.",
+      "tag": "2"
+     },
+     {
+      "title": "Rapports",
+      "text": "Études et rapports du programme.",
+      "tag": "3"
+     },
+     {
+      "title": "Outils",
+      "text": "Applications et logiciels recommandés.",
+      "tag": "4"
+     }
+    ]
+   },
+   {
+    "type": "prose",
+    "title": "Documents à télécharger",
+    "paragraphs": [
+     "Guides, fiches pratiques et rapports seront mis en ligne ici dès leur publication."
+    ],
+    "tone": "soft"
+   },
+   {
+    "type": "cta",
+    "title": "Vous êtes journaliste ou responsable de média ?",
+    "text": "Votre demande est confidentielle et ne nécessite aucun compte.",
+    "label": "Demander une aide",
+    "href": "/aide"
+   }
+  ]
+ },
+ "transparence": {
+  "crumb": "Transparence",
+  "hero": {
+   "eyebrow": "Transparence",
+   "title": "Transparence et redevabilité",
+   "text": "Chaque don compte. Nous rendons compte de ce que nous recevons et de ce que nous faisons.",
+   "image": "hero-transparency"
+  },
+  "blocks": [
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 4,
+    "title": "Ce que nous publierons",
+    "text": "Dès les premières activités, ces informations seront accessibles à tous.",
+    "items": [
+     {
+      "title": "Indicateurs publics",
+      "text": "Nombre de journalistes soutenus, de médias relancés et de formations dispensées.",
+      "tag": "1"
+     },
+     {
+      "title": "Rapports narratifs",
+      "text": "Un compte rendu régulier des activités et des résultats du programme.",
+      "tag": "2"
+     },
+     {
+      "title": "Rapports financiers",
+      "text": "L’origine des fonds reçus et la manière dont ils sont utilisés.",
+      "tag": "3"
+     },
+     {
+      "title": "Protection des données",
+      "text": "Aucune donnée personnelle n’est publiée.",
+      "tag": "4"
+     }
+    ]
+   },
+   {
+    "type": "prose",
+    "title": "Premiers rapports à venir",
+    "paragraphs": [
+     "Les premiers rapports narratifs et financiers seront mis en ligne ici dès leur publication."
+    ],
+    "tone": "soft"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "aide/suivi": {
+  "crumb": "Suivi",
+  "hero": {
+   "eyebrow": "Demander une aide",
+   "title": "Suivre ma demande",
+   "text": "Entrez votre numéro de suivi anonyme pour consulter l’état de votre demande.",
+   "image": "hero-aid"
+  },
+  "blocks": [
+   {
+    "type": "form",
+    "kind": "tracking"
+   },
+   {
+    "type": "faq",
+    "tone": "soft",
+    "title": "Questions sur le suivi",
+    "items": [
+     {
+      "q": "J’ai perdu mon numéro de suivi.",
+      "a": "Écrivez-nous par un canal sécurisé en décrivant votre demande, sans donner d’informations sensibles."
+     },
+     {
+      "q": "Combien de temps pour une réponse ?",
+      "a": "Les délais dépendent du type de demande ; l’équipe vous les précisera lors du premier contact."
+     }
+    ]
+   }
+  ]
+ },
+ "aide/criteres": {
+  "crumb": "Critères",
+  "hero": {
+   "eyebrow": "Demander une aide",
+   "title": "Qui peut demander une aide ?",
+   "text": "Les critères d’éligibilité et le déroulement d’une demande.",
+   "image": "hero-aid"
+  },
+  "blocks": [
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 3,
+    "title": "Les bénéficiaires",
+    "items": [
+     {
+      "title": "Journalistes",
+      "text": "Reporters, pigistes et journalistes déplacés.",
+      "tag": "1"
+     },
+     {
+      "title": "Médias",
+      "text": "Radios communautaires, rédactions et médias en ligne.",
+      "tag": "2"
+     },
+     {
+      "title": "Professionnels des médias",
+      "text": "Techniciens, photographes et équipes de production.",
+      "tag": "3"
+     }
+    ]
+   },
+   {
+    "type": "steps",
+    "tone": "soft",
+    "title": "Le déroulement",
+    "cols": 4,
+    "items": [
+     {
+      "title": "Je remplis le formulaire",
+      "text": "Sans compte, avec le minimum d’informations."
+     },
+     {
+      "title": "Je reçois un numéro",
+      "text": "Un numéro de suivi anonyme."
+     },
+     {
+      "title": "Mon dossier est étudié",
+      "text": "Par une équipe restreinte et formée."
+     },
+     {
+      "title": "Je suis recontacté",
+      "text": "Par le canal que j’ai choisi."
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Prêt à faire votre demande ?",
+    "text": "Elle est confidentielle et gratuite.",
+    "label": "Accéder au formulaire",
+    "href": "/aide"
+   }
+  ]
+ },
+ "soutenir": {
+  "crumb": "Soutenir",
+  "hero": {
+   "eyebrow": "Soutenir",
+   "title": "Un don aujourd’hui, une voix qui continue demain",
+   "text": "Trois façons d’agir : donner, devenir partenaire, parrainer un média.",
+   "image": "hero-support"
+  },
+  "blocks": [
+   {
+    "type": "cards",
+    "variant": "media",
+    "cols": 3,
+    "title": "Comment soutenir",
+    "items": [
+     {
+      "title": "Faire un don",
+      "text": "Ponctuel ou mensuel, en ligne.",
+      "image": "support-1",
+      "href": "/soutenir/don",
+      "tag": "Don"
+     },
+     {
+      "title": "Devenir partenaire",
+      "text": "Fondations, entreprises, organisations.",
+      "image": "support-2",
+      "href": "/soutenir/partenariat",
+      "tag": "Partenariat"
+     },
+     {
+      "title": "Parrainer un média",
+      "text": "Accompagner un média dans la durée.",
+      "image": "support-3",
+      "href": "/soutenir/parrainage",
+      "tag": "Parrainage"
+     }
+    ]
+   },
+   {
+    "type": "faq",
+    "title": "Questions fréquentes",
+    "items": [
+     {
+      "q": "À quoi servent les dons ?",
+      "a": "À financer l’aide d’urgence, le matériel, la protection et la formation. L’utilisation des fonds est publiée."
+     },
+     {
+      "q": "Puis-je obtenir un reçu ?",
+      "a": "Les modalités de reçu dépendent de la structure juridique qui reçoit les fonds et seront précisées avant l’ouverture des dons en ligne."
+     }
+    ]
+   }
+  ]
+ },
+ "soutenir/don": {
+  "crumb": "Don",
+  "hero": {
+   "eyebrow": "Soutenir",
+   "title": "Faire un don",
+   "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la sécurité des journalistes.",
+   "image": "hero-support"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Les dons en ligne ouvriront prochainement",
+    "paragraphs": [
+     "Le paiement en ligne n’est pas encore disponible. Pour soutenir le programme dès maintenant, par un don, un partenariat ou le parrainage d’un média, contactez-nous."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Soutenir dès maintenant",
+    "text": "Notre équipe vous répondra et vous indiquera comment procéder.",
+    "label": "Nous contacter",
+    "href": "/contact"
+   },
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 3,
+    "tone": "soft",
+    "title": "Votre don peut contribuer à",
+    "items": [
+     {
+      "title": "Du matériel remplacé",
+      "text": "Caméras, micros, ordinateurs.",
+      "tag": "✓"
+     },
+     {
+      "title": "Une formation",
+      "text": "Sécurité numérique et journalisme.",
+      "tag": "✓"
+     },
+     {
+      "title": "Une radio relancée",
+      "text": "Remise en service d’une antenne.",
+      "tag": "✓"
+     }
+    ]
+   },
+   {
+    "type": "faq",
+    "title": "Questions sur les dons",
+    "items": [
+     {
+      "q": "Mon paiement est-il sécurisé ?",
+      "a": "Le paiement sera traité par un prestataire de paiement certifié. Les modalités seront précisées avant l’ouverture des dons en ligne."
+     },
+     {
+      "q": "Puis-je arrêter un don mensuel ?",
+      "a": "Oui, à tout moment, selon les modalités qui seront précisées."
+     }
+    ]
+   }
+  ]
+ },
+ "soutenir/partenariat": {
+  "crumb": "Partenariat",
+  "hero": {
+   "eyebrow": "Soutenir",
+   "title": "Devenir partenaire",
+   "text": "Fondations, entreprises, médias et organisations : agissons ensemble.",
+   "image": "hero-support"
+  },
+  "blocks": [
+   {
+    "type": "split",
+    "title": "Pourquoi s’associer",
+    "text": "Un partenariat vous permet de soutenir concrètement la liberté de l’information.",
+    "bullets": [
+     "Impact mesuré et publié",
+     "Visibilité auprès d’un réseau international",
+     "Actions co-construites"
+    ],
+    "image": "support-2"
+   },
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 4,
+    "tone": "soft",
+    "title": "Types de partenaires",
+    "items": [
+     {
+      "title": "Fondations",
+      "text": "Financements pluriannuels.",
+      "tag": "1"
+     },
+     {
+      "title": "Entreprises",
+      "text": "Mécénat et dons de matériel.",
+      "tag": "2"
+     },
+     {
+      "title": "Médias",
+      "text": "Relais et coproductions.",
+      "tag": "3"
+     },
+     {
+      "title": "ONG",
+      "text": "Complémentarité d’actions.",
+      "tag": "4"
+     }
+    ]
+   },
+   {
+    "type": "form",
+    "kind": "contact",
+    "title": "Parlons de votre projet"
+   }
+  ]
+ },
+ "soutenir/parrainage": {
+  "crumb": "Parrainage",
+  "hero": {
+   "eyebrow": "Soutenir",
+   "title": "Parrainer un média",
+   "text": "Accompagnez un média ou un journaliste dans la durée.",
+   "image": "hero-support"
+  },
+  "blocks": [
+   {
+    "type": "steps",
+    "title": "Comment parrainer",
+    "cols": 3,
+    "items": [
+     {
+      "title": "Je choisis",
+      "text": "Une radio, un journaliste ou un équipement."
+     },
+     {
+      "title": "Je m’engage",
+      "text": "Pour une durée et un montant adaptés."
+     },
+     {
+      "title": "Je reçois des nouvelles",
+      "text": "Rapports et témoignages réguliers."
+     }
+    ]
+   },
+   {
+    "type": "cards",
+    "variant": "media",
+    "cols": 3,
+    "tone": "soft",
+    "title": "Formules de parrainage",
+    "items": [
+     {
+      "title": "Parrainer une radio",
+      "text": "Accompagner une radio communautaire.",
+      "image": "support-1",
+      "tag": "Formule 1"
+     },
+     {
+      "title": "Parrainer un journaliste",
+      "text": "Soutenir un reporter déplacé.",
+      "image": "support-2",
+      "tag": "Formule 2"
+     },
+     {
+      "title": "Parrainer un équipement",
+      "text": "Financer du matériel de reportage.",
+      "image": "support-3",
+      "tag": "Formule 3"
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "partenaires": {
+  "crumb": "Partenaires",
+  "hero": {
+   "eyebrow": "Partenaires",
+   "title": "Ceux qui agissent avec nous",
+   "text": "Organisations, fondations et médias engagés pour la liberté de l’information.",
+   "image": "hero-about"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Nos partenaires",
+    "paragraphs": [
+     "Les organisations, fondations et médias qui accompagnent le programme seront présentés ici."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Rejoignez-nous",
+    "text": "Devenez partenaire du programme.",
+    "label": "Devenir partenaire",
+    "href": "/soutenir/partenariat"
+   }
+  ]
+ },
+ "equipe": {
+  "crumb": "Équipe",
+  "hero": {
+   "eyebrow": "Équipe",
+   "title": "Les personnes derrière le programme",
+   "text": "Une équipe engagée, au service des journalistes et des médias.",
+   "image": "hero-about"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Notre équipe",
+    "paragraphs": [
+     "L’équipe du programme sera présentée prochainement."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Envie de contribuer ?",
+    "text": "Écrivez-nous pour proposer vos compétences.",
+    "label": "Nous contacter",
+    "href": "/contact"
+   }
+  ]
+ },
+ "campagnes": {
+  "crumb": "Campagnes",
+  "hero": {
+   "eyebrow": "Campagnes",
+   "title": "Campagnes et mobilisations",
+   "text": "Nos campagnes de sensibilisation et de collecte.",
+   "image": "hero-campaigns"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Campagnes en cours",
+    "paragraphs": [
+     "Aucune campagne n’est en cours pour le moment. Les prochaines mobilisations seront annoncées ici."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Signer nos pétitions",
+    "text": "Faites entendre la voix des journalistes et des médias de l’Est de la RDC.",
+    "label": "Voir les pétitions",
+    "href": "/petitions"
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "direct": {
+  "crumb": "En direct",
+  "hero": {
+   "eyebrow": "En direct",
+   "title": "Diffusions en direct",
+   "text": "Suivez en direct les émissions, conférences et reportages des journalistes et des médias de l’Est de la RDC.",
+   "image": "hero-news"
+  },
+  "blocks": [
+   {
+    "type": "live",
+    "status": "off",
+    "title": "Diffusions en direct",
+    "text": "Suivez en direct les émissions, conférences et reportages. Lorsqu’une diffusion est en cours, elle s’affiche ici.",
+    "label": "Être prévenu du prochain direct",
+    "href": "/newsletter",
+    "image": "hero-news"
+   },
+   {
+    "type": "prose",
+    "title": "Prochains directs",
+    "paragraphs": [
+     "Aucun direct n’est programmé pour le moment. Les dates et heures seront annoncées ici et dans la lettre d’information."
+    ],
+    "tone": "soft"
+   }
+  ]
+ },
+ "rapports": {
+  "crumb": "Rapports et investigations",
+  "hero": {
+   "eyebrow": "Rapports",
+   "title": "Rapports et investigations",
+   "text": "Enquêtes, rapports de terrain et analyses sur la situation des journalistes et des médias de l’Est de la RDC.",
+   "image": "hero-transparency"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Rapports et enquêtes",
+    "paragraphs": [
+     "Les premiers rapports de terrain, enquêtes et analyses seront publiés ici dès leur parution."
+    ],
+    "tone": "soft"
+   },
+   {
+    "type": "prose",
+    "title": "Notre démarche",
+    "paragraphs": [
+     "Nos enquêtes suivent les principes de la déontologie journalistique : vérification, recoupement des sources et protection des personnes exposées."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Vous avez une information à nous transmettre ?",
+    "text": "Contactez-nous pour signaler un cas ou proposer une enquête.",
+    "label": "Nous contacter",
+    "href": "/contact"
+   }
+  ]
+ },
+ "petitions": {
+  "crumb": "Pétitions",
+  "hero": {
+   "eyebrow": "Agir",
+   "title": "Signez nos pétitions",
+   "text": "Faites entendre la voix des journalistes et des médias de l’Est de la RDC : signez, partagez, agissez.",
+   "image": "hero-campaigns"
+  },
+  "blocks": [
+   {
+    "type": "petitions",
+    "title": "Pétitions en cours",
+    "text": "Une signature prend moins d’une minute.",
+    "items": [
+     {
+      "title": "Protéger les journalistes de l’Est de la RDC",
+      "text": "Nous demandons que la sécurité des journalistes soit garantie et que les menaces contre la presse cessent."
+     },
+     {
+      "title": "Un fonds d’urgence pour relancer les rédactions",
+      "text": "Nous demandons un soutien concret pour remplacer le matériel et remettre les médias en marche."
+     },
+     {
+      "title": "Garantir l’accès à une information libre et fiable",
+      "text": "Nous demandons que les populations de l’Est de la RDC puissent s’informer librement."
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Partagez la mobilisation",
+    "text": "Abonnez-vous à la lettre d’information pour être informé des suites données à nos pétitions.",
+    "label": "S’abonner",
+    "href": "/newsletter"
+   }
+  ]
+ },
+ "galerie": {
+  "crumb": "Galerie",
+  "hero": {
+   "eyebrow": "Galerie",
+   "title": "Photos et vidéos",
+   "text": "Le travail des journalistes et des médias en images.",
+   "image": "hero-gallery"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Galerie à venir",
+    "paragraphs": [
+     "Les photos et vidéos du programme seront publiées ici, dans le respect de la sécurité et du consentement des personnes."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Aidez-nous à protéger ceux qui nous informent",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la formation.",
+    "label": "Soutenir le programme",
+    "href": "/soutenir/don"
+   }
+  ]
+ },
+ "presse": {
+  "crumb": "Presse",
+  "hero": {
+   "eyebrow": "Presse",
+   "title": "Espace presse",
+   "text": "Communiqués, kit média et contact presse.",
+   "image": "hero-news"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Communiqués et kit média",
+    "paragraphs": [
+     "Les communiqués, logos et visuels du programme seront disponibles ici."
+    ]
+   },
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 2,
+    "tone": "soft",
+    "title": "Contact presse",
+    "items": [
+     {
+      "title": "Contact presse",
+      "text": "Écrivez-nous via la page Contact en précisant votre média.",
+      "tag": "1",
+      "href": "/contact"
+     },
+     {
+      "title": "Demandes d’interview",
+      "text": "Écrivez-nous en précisant votre média et votre échéance.",
+      "tag": "2",
+      "href": "/contact"
+     }
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "crumb": "FAQ",
+  "hero": {
+   "eyebrow": "FAQ",
+   "title": "Questions fréquentes",
+   "text": "Les réponses aux questions les plus posées.",
+   "image": "hero-faq"
+  },
+  "blocks": [
+   {
+    "type": "faq",
+    "items": [
+     {
+      "q": "Qui peut demander une aide ?",
+      "a": "Les journalistes et médias congolais touchés par les conflits armés et les crises humanitaires dans l’Est de la RDC."
+     },
+     {
+      "q": "Ma demande d’aide est-elle confidentielle ?",
+      "a": "Oui. Vous pouvez écrire sans compte, ne donner que les informations nécessaires et choisir un canal sécurisé."
+     },
+     {
+      "q": "Comment soutenir le programme ?",
+      "a": "Par un don, un partenariat ou le parrainage d’un média."
+     },
+     {
+      "q": "Qui porte Eastern Congo Media Relief ?",
+      "a": "Le programme est porté par Media for Development."
+     },
+     {
+      "q": "Comment savoir à quoi servent les dons ?",
+      "a": "Des rapports et indicateurs publics sont publiés sur la page Transparence."
+     },
+     {
+      "q": "Puis-je proposer mes compétences ?",
+      "a": "Oui : écrivez-nous via la page Contact."
+     },
+     {
+      "q": "Dans quelles langues le site est-il disponible ?",
+      "a": "En français et en anglais."
+     },
+     {
+      "q": "Comment suivre ma demande ?",
+      "a": "Avec votre numéro de suivi anonyme, sur la page de suivi."
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Vous êtes journaliste ou responsable de média ?",
+    "text": "Votre demande est confidentielle et ne nécessite aucun compte.",
+    "label": "Demander une aide",
+    "href": "/aide"
+   }
+  ]
+ },
+ "contact": {
+  "crumb": "Contact",
+  "hero": {
+   "eyebrow": "Contact",
+   "title": "Nous contacter",
+   "text": "Une question, un partenariat, une proposition de soutien ? Écrivez-nous.",
+   "image": "hero-contact"
+  },
+  "blocks": [
+   {
+    "type": "cards",
+    "variant": "icon",
+    "cols": 3,
+    "title": "Nos coordonnées",
+    "items": [
+     {
+      "title": "E-mail",
+      "text": "contact@votre-domaine.org",
+      "tag": "1"
+     },
+     {
+      "title": "Adresse",
+      "text": "Adresse à renseigner",
+      "tag": "2"
+     },
+     {
+      "title": "Réseaux sociaux",
+      "text": "Liens à renseigner",
+      "tag": "3"
+     }
+    ]
+   },
+   {
+    "type": "form",
+    "kind": "contact",
+    "tone": "soft",
+    "title": "Écrivez-nous"
+   }
+  ],
+  "sample": true
+ },
+ "newsletter": {
+  "crumb": "Lettre d’information",
+  "hero": {
+   "eyebrow": "Newsletter",
+   "title": "Restez informé",
+   "text": "Recevez les actualités du programme et les histoires du terrain.",
+   "image": "hero-news"
+  },
+  "blocks": [
+   {
+    "type": "form",
+    "kind": "newsletter"
+   },
+   {
+    "type": "prose",
+    "tone": "soft",
+    "title": "Notre engagement",
+    "paragraphs": [
+     "Une lettre d’information régulière, sans spam. Vous pouvez vous désabonner à tout moment."
+    ]
+   }
+  ]
+ },
+ "mentions-legales": {
+  "crumb": "Mentions légales",
+  "hero": {
+   "eyebrow": "Informations légales",
+   "title": "Mentions légales",
+   "text": "Version provisoire, à faire valider par Media for Development."
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "paragraphs": [
+     "Éditeur du site : à renseigner (Media for Development).",
+     "Directeur de la publication : à renseigner.",
+     "Hébergeur : à renseigner.",
+     "Contact : contact@votre-domaine.org"
+    ]
+   }
+  ]
+ },
+ "conditions": {
+  "crumb": "Conditions d’utilisation",
+  "hero": {
+   "eyebrow": "Informations légales",
+   "title": "Conditions d’utilisation",
+   "text": "Version provisoire, à faire valider par Media for Development."
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "paragraphs": [
+     "Accès au site : le site est accessible gratuitement. L’éditeur peut en modifier ou en interrompre l’accès à tout moment, notamment pour des raisons de maintenance ou de sécurité.",
+     "Propriété intellectuelle : les contenus sont protégés ; leur réutilisation nécessite une autorisation.",
+     "Responsabilité : les informations sont fournies à titre indicatif."
+    ]
+   }
+  ]
+ },
+ "confidentialite": {
+  "crumb": "Confidentialité et protection des données",
+  "hero": {
+   "eyebrow": "Informations légales",
+   "title": "Confidentialité et protection des données",
+   "text": "Version provisoire, à faire valider par Media for Development."
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "paragraphs": [
+     "Données collectées : uniquement les informations que vous saisissez. Aucun compte n’est requis pour demander une aide.",
+     "Protection : les informations personnelles d’une demande sont chiffrées avant d’être enregistrées et accessibles à un petit nombre de personnes nommées.",
+     "Statistiques : aucun suivi publicitaire. Aucune donnée personnelle n’est publiée."
+    ]
+   }
+  ]
+ },
+ "plan-du-site": {
+  "crumb": "Plan du site",
+  "hero": {
+   "eyebrow": "Navigation",
+   "title": "Plan du site",
+   "text": "Toutes les pages du site."
+  },
+  "blocks": [
+   {
+    "type": "sitemap"
+   }
+  ]
+ }
+}

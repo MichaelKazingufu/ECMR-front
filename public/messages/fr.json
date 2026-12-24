@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "title": "Soutenir les journalistes de l’Est de la RDC",
+    "description": "Aidez les journalistes et les médias de l’Est de la RDC à travailler en sécurité : aide d’urgence, matériel, protection et formation. Faites un don."
+  },
+  "nav": {
+    "programme": "Le programme",
+    "stories": "Histoires",
+    "aid": "Demander une aide",
+    "transparency": "Transparence",
+    "contact": "Contact",
+    "donate": "Soutenir",
+    "menu": "Menu",
+    "skip": "Aller au contenu",
+    "more": "Plus",
+    "live": "En direct"
+  },
+  "hero": {
+    "eyebrow": "Solidarité internationale avec les journalistes et les médias",
+    "title": "Soutenons la relance, la reconstruction et la résilience des médias de l’Est de la RDC",
+    "slogan": "La solidarité qui protège ceux qui nous informent.",
+    "text": "Depuis l’intensification du conflit et l’aggravation de la crise humanitaire dans l’Est de la RDC, de nombreux journalistes ont dû quitter leur domicile et leur lieu de travail. Des rédactions ont été dépouillées, des équipements détruits ou emportés, des médias ont cessé de fonctionner et des professionnels de l’information ont perdu leurs moyens de subsistance. Eastern Congo Media Relief leur apporte une aide d’urgence, du matériel, une protection et des formations pour que l’information libre continue d’exister.",
+    "ctaDonate": "Soutenir le programme",
+    "ctaAid": "Je suis journaliste : demander une aide",
+    "stats": [
+      {
+        "v": "6",
+        "l": "Axes d’action"
+      },
+      {
+        "v": "FR · EN",
+        "l": "Langues du site"
+      },
+      {
+        "v": "Sans compte",
+        "l": "Pour demander une aide"
+      }
+    ],
+    "ctaLive": "Regarder le direct"
+  },
+  "why": {
+    "title": "Sans journalistes, il n’y a plus d’information libre",
+    "text": "Dans l’Est de la République démocratique du Congo, informer est devenu un acte de courage. Quand une rédaction tombe, c’est toute une population qui perd sa source d’information fiable.",
+    "items": [
+      {
+        "t": "Des rédactions dépouillées",
+        "d": "Équipements volés, studios détruits : des médias ne peuvent plus émettre."
+      },
+      {
+        "t": "Des journalistes déplacés et en difficulté",
+        "d": "Ils ont quitté leur domicile et leurs outils de travail, mais continuent de rapporter les faits."
+      },
+      {
+        "t": "Des populations privées d’information",
+        "d": "Sans information fiable, rumeurs et désinformation prennent la place."
+      }
+    ],
+    "closing": "Votre soutien permet à ceux qui informent de continuer, en sécurité."
+  },
+  "axes": {
+    "title": "Une réponse coordonnée en six axes : de l’urgence au plaidoyer",
+    "text": "Soutenir les journalistes, reconstruire les médias et renforcer leur autonomie en RDC : un programme complet pour préserver le droit à une information libre et fiable.",
+    "items": [
+      {
+        "t": "Assistance d’urgence",
+        "d": "Aide immédiate aux journalistes déplacés ou menacés."
+      },
+      {
+        "t": "Équipement et relance des médias",
+        "d": "Remplacement d’équipements et relance des radios et rédactions."
+      },
+      {
+        "t": "Protection et sécurité",
+        "d": "Sécurité physique et numérique des professionnels exposés."
+      },
+      {
+        "t": "Renforcement des capacités",
+        "d": "Formations en journalisme, vérification et outils numériques."
+      },
+      {
+        "t": "Viabilité économique",
+        "d": "Accompagner les médias vers des modèles durables."
+      },
+      {
+        "t": "Plaidoyer et solidarité",
+        "d": "Mobiliser l’attention et les ressources au niveau international."
+      }
+    ]
+  },
+  "stories": {
+    "title": "Les voix de ceux qui continuent d’informer",
+    "text": "Portraits, témoignages et reportages de journalistes et de médias de l’Est de la RDC.",
+    "read": "Lire l’histoire →",
+    "items": [
+      {
+        "tag": "Portrait",
+        "t": "Une radio communautaire qui reprend l’antenne"
+      },
+      {
+        "tag": "Témoignage",
+        "t": "Reporter déplacé, matériel perdu, mission intacte"
+      },
+      {
+        "tag": "Reportage",
+        "t": "Informer malgré l’insécurité"
+      }
+    ]
+  },
+  "aid": {
+    "eyebrow": "Pour les journalistes et les médias",
+    "title": "Demander une aide, en toute confidentialité",
+    "text": "Votre sécurité passe avant tout. Vous pouvez envoyer une demande sans créer de compte et être recontacté par le canal que vous choisissez.",
+    "cta": "Accéder au formulaire sécurisé",
+    "steps": [
+      {
+        "t": "Décrivez votre besoin.",
+        "d": "Seulement les informations nécessaires."
+      },
+      {
+        "t": "Recevez un numéro de suivi anonyme.",
+        "d": "Il remplace tout compte."
+      },
+      {
+        "t": "Soyez recontacté en sécurité.",
+        "d": "Signal ou adresse chiffrée."
+      }
+    ],
+    "form": {
+      "warning": "Si vous partagez cet appareil ou craignez d’être surveillé, utilisez un autre appareil ou quittez cette page avec le bouton ci-dessous.",
+      "quickExit": "Quitter rapidement",
+      "needType": "Type d’aide",
+      "needs": {
+        "emergency": "Aide d’urgence",
+        "equipment": "Remplacement d’équipement",
+        "relaunch": "Relance d’un média",
+        "protection": "Protection et sécurité",
+        "training": "Formation"
+      },
+      "province": "Province ou zone",
+      "name": "Nom ou pseudonyme (facultatif)",
+      "description": "Décrivez votre situation et votre besoin",
+      "channel": "Canal de contact préféré",
+      "channels": {
+        "signal": "Signal",
+        "email": "E-mail",
+        "phone": "Téléphone",
+        "whatsapp": "WhatsApp"
+      },
+      "contactValue": "Numéro ou adresse pour vous joindre",
+      "submit": "Envoyer ma demande",
+      "sending": "Envoi en cours…",
+      "success": "Demande reçue. Conservez votre numéro de suivi :",
+      "errorInvalid": "Merci de vérifier les champs (description d’au moins 20 caractères).",
+      "errorLimit": "Trop de demandes depuis cet appareil. Réessayez plus tard.",
+      "errorServer": "Service momentanément indisponible. Réessayez plus tard."
+    }
+  },
+  "support": {
+    "title": "Un don aujourd’hui, une voix qui continue demain",
+    "text": "Votre soutien contribue à financer l’aide d’urgence, le matériel et la sécurité des journalistes de l’Est de la RDC.",
+    "items": [
+      "Du matériel de reportage remplacé",
+      "Une formation à la sécurité numérique",
+      "Une radio communautaire relancée"
+    ],
+    "note": "Votre don peut contribuer à ces actions. L’utilisation des fonds est publiée dans nos rapports de transparence.",
+    "soon": "Les dons en ligne ouvriront très prochainement. Pour soutenir le programme dès maintenant (don, partenariat, parrainage d’un média), contactez-nous.",
+    "contact": "Nous contacter",
+    "give": "Faire un don"
+  },
+  "transparency": {
+    "title": "Transparence et redevabilité",
+    "text": "Chaque don compte. Rapports narratifs et financiers, indicateurs publics et utilisation des fonds seront accessibles à tous, sans donnée personnelle.",
+    "stats": [
+      "Journalistes aidés",
+      "Médias relancés",
+      "Formations"
+    ]
+  },
+  "faq": {
+    "title": "Questions fréquentes",
+    "items": [
+      {
+        "q": "Qui peut demander une aide ?",
+        "a": "Les journalistes et les médias congolais touchés par les conflits armés et les crises humanitaires dans l’Est de la RDC : reporters, journalistes déplacés, radios communautaires et rédactions."
+      },
+      {
+        "q": "Ma demande d’aide est-elle confidentielle ?",
+        "a": "Oui, c’est notre priorité. Vous pouvez écrire sans créer de compte, ne donner que les informations nécessaires et choisir un canal de contact sécurisé."
+      },
+      {
+        "q": "Comment soutenir le programme ?",
+        "a": "Par un don en ligne, un partenariat ou le parrainage d’un média. Chaque soutien finance de l’aide d’urgence, du matériel, de la protection et de la formation."
+      },
+      {
+        "q": "Qui porte Eastern Congo Media Relief ?",
+        "a": "Le programme est porté par Media for Development, qui mobilise la solidarité internationale en faveur des journalistes et des médias de l’Est de la RDC."
+      },
+      {
+        "q": "Comment savoir à quoi servent les dons ?",
+        "a": "Des rapports narratifs et financiers et des indicateurs publics, sans donnée personnelle, sont publiés sur la page Transparence."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "Une question, un partenariat, une proposition de soutien ? Écrivez-nous.",
+    "email": "Adresse e-mail",
+    "missing": "Adresse de contact à renseigner (variable NEXT_PUBLIC_CONTACT_EMAIL)."
+  },
+  "privacy": {
+    "title": "Confidentialité et protection des données",
+    "text": "Version provisoire à faire valider par Media for Development.",
+    "items": [
+      {
+        "t": "Données collectées",
+        "d": "Pour une demande d’aide : uniquement les informations que vous saisissez. Aucun compte n’est requis."
+      },
+      {
+        "t": "Protection",
+        "d": "Les informations personnelles d’une demande sont chiffrées avant d’être enregistrées et accessibles à un petit nombre de personnes nommées."
+      },
+      {
+        "t": "Statistiques",
+        "d": "Aucun suivi publicitaire. Aucune donnée personnelle n’est publiée."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "La solidarité qui protège ceux qui nous informent.",
+    "program": "Le programme",
+    "by": "Un programme de",
+    "byName": "Media for Development",
+    "privacy": "Confidentialité",
+    "rights": "© 2026 Eastern Congo Media Relief",
+    "group_programme": "Le programme",
+    "group_inform": "S’informer",
+    "group_act": "Agir",
+    "group_legal": "Informations"
+  },
+  "ui": {
+    "home": "Accueil",
+    "readMore": "Lire →",
+    "download": "Télécharger",
+    "seeAll": "Tout voir",
+    "aid": "Demander une aide",
+    "mockup": "Ce formulaire n’est pas encore actif : votre message n’a pas été envoyé.",
+    "sample": "Page en cours de finalisation : certaines informations restent à renseigner avant publication.",
+    "email": "Adresse e-mail",
+    "consent": "J’accepte de recevoir la lettre d’information et je peux me désabonner à tout moment.",
+    "subscribe": "Je m’abonne",
+    "name": "Nom",
+    "subject": "Objet",
+    "message": "Message",
+    "send": "Envoyer",
+    "tracking": "Numéro de suivi",
+    "trackBtn": "Consulter l’état de ma demande",
+    "monthly": "Don mensuel",
+    "once": "Don ponctuel",
+    "custom": "Autre montant (USD)",
+    "donateBtn": "Donner",
+    "perMonth": "mois",
+    "notFoundTitle": "Page introuvable",
+    "notFoundText": "La page demandée n’existe pas ou a été déplacée.",
+    "live": "En direct",
+    "offAir": "Hors antenne",
+    "watchLive": "Regarder le direct",
+    "sign": "Signer la pétition",
+    "signAll": "Signer nos pétitions",
+    "signatures": "signatures",
+    "goal": "Objectif",
+    "country": "Pays (facultatif)",
+    "consentPetition": "J’accepte que ma signature soit comptabilisée dans cette pétition."
+  },
+  "quick": {
+    "live": {
+      "t": "Diffusions en direct",
+      "d": "Suivez nos émissions et reportages en direct."
+    },
+    "reports": {
+      "t": "Rapports et investigations",
+      "d": "Enquêtes et rapports de terrain."
+    },
+    "petitions": {
+      "t": "Signer nos pétitions",
+      "d": "Faites entendre la voix des journalistes."
+    }
+  }
+}

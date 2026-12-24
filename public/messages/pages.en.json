@@ -1,0 +1,100 @@
+{
+ "direct": {
+  "crumb": "Live",
+  "hero": {
+   "eyebrow": "Live",
+   "title": "Live broadcasts",
+   "text": "Follow live shows, conferences and reports by journalists and media in Eastern DR Congo.",
+   "image": "hero-news"
+  },
+  "blocks": [
+   {
+    "type": "live",
+    "status": "off",
+    "title": "Live broadcasts",
+    "text": "Follow shows, conferences and reports live. When a broadcast is under way, it appears here.",
+    "label": "Get notified of the next live broadcast",
+    "href": "/newsletter",
+    "image": "hero-news"
+   },
+   {
+    "type": "prose",
+    "title": "Upcoming live broadcasts",
+    "paragraphs": [
+     "No live broadcast is scheduled at the moment. Dates and times will be announced here and in the newsletter."
+    ],
+    "tone": "soft"
+   }
+  ]
+ },
+ "rapports": {
+  "crumb": "Reports and investigations",
+  "hero": {
+   "eyebrow": "Reports",
+   "title": "Reports and investigations",
+   "text": "Investigations, field reports and analyses on the situation of journalists and media in Eastern DR Congo.",
+   "image": "hero-transparency"
+  },
+  "blocks": [
+   {
+    "type": "prose",
+    "title": "Reports and investigations",
+    "paragraphs": [
+     "The first field reports, investigations and analyses will be published here as soon as they are released."
+    ],
+    "tone": "soft"
+   },
+   {
+    "type": "prose",
+    "title": "Our approach",
+    "paragraphs": [
+     "Our investigations follow the principles of journalistic ethics: verification, cross-checking of sources and protection of people at risk."
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Do you have information to share with us?",
+    "text": "Contact us to report a case or suggest an investigation.",
+    "label": "Contact us",
+    "href": "/contact"
+   }
+  ]
+ },
+ "petitions": {
+  "crumb": "Petitions",
+  "hero": {
+   "eyebrow": "Take action",
+   "title": "Sign our petitions",
+   "text": "Make the voice of journalists and media in Eastern DR Congo heard: sign, share, act.",
+   "image": "hero-campaigns"
+  },
+  "blocks": [
+   {
+    "type": "petitions",
+    "title": "Current petitions",
+    "text": "Signing takes less than a minute.",
+    "items": [
+     {
+      "title": "Protect journalists in Eastern DR Congo",
+      "text": "We call for journalists’ safety to be guaranteed and for threats against the press to stop."
+     },
+     {
+      "title": "An emergency fund to relaunch newsrooms",
+      "text": "We call for concrete support to replace equipment and get media back on air."
+     },
+     {
+      "title": "Guarantee access to free and reliable information",
+      "text": "We call for the people of Eastern DR Congo to be able to inform themselves freely."
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "title": "Share the mobilisation",
+    "text": "Subscribe to the newsletter to be informed of the outcome of our petitions.",
+    "label": "Subscribe",
+    "href": "/newsletter"
+   }
+  ]
+ }
+}

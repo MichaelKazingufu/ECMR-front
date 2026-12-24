@@ -1,0 +1,289 @@
+{
+  "meta": {
+    "title": "Support journalists in Eastern DR Congo",
+    "description": "Help journalists and media in Eastern DR Congo work safely: emergency aid, equipment, protection and training. Make a donation."
+  },
+  "nav": {
+    "programme": "The programme",
+    "stories": "Stories",
+    "aid": "Request support",
+    "transparency": "Transparency",
+    "contact": "Contact",
+    "donate": "Donate",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "more": "More",
+    "live": "Live"
+  },
+  "hero": {
+    "eyebrow": "International solidarity with journalists and media",
+    "title": "Let’s support the relaunch, reconstruction and resilience of media in Eastern DR Congo",
+    "slogan": "Solidarity that protects those who inform us.",
+    "text": "Since the escalation of the conflict and the worsening humanitarian crisis in Eastern DR Congo, many journalists have had to leave their homes and workplaces. Newsrooms have been stripped, equipment destroyed or taken, media outlets have stopped operating and information professionals have lost their livelihoods. Eastern Congo Media Relief provides them with emergency aid, equipment, protection and training so that free information can continue to exist.",
+    "ctaDonate": "Support the programme",
+    "ctaAid": "I am a journalist: request support",
+    "stats": [
+      {
+        "v": "6",
+        "l": "Areas of action"
+      },
+      {
+        "v": "FR · EN",
+        "l": "Site languages"
+      },
+      {
+        "v": "No account",
+        "l": "To request support"
+      }
+    ],
+    "ctaLive": "Watch live"
+  },
+  "why": {
+    "title": "Without journalists, there is no free information",
+    "text": "In Eastern DR Congo, reporting has become an act of courage. When a newsroom falls, an entire population loses its reliable source of news.",
+    "items": [
+      {
+        "t": "Stripped newsrooms",
+        "d": "Stolen equipment, destroyed studios: some outlets can no longer broadcast."
+      },
+      {
+        "t": "Displaced journalists in hardship",
+        "d": "They have left their homes and their tools, yet keep reporting the facts."
+      },
+      {
+        "t": "Communities deprived of information",
+        "d": "Without reliable information, rumours and disinformation take its place."
+      }
+    ],
+    "closing": "Your support lets those who inform keep going, safely."
+  },
+  "axes": {
+    "title": "A coordinated six-part response: from emergency to advocacy",
+    "text": "Supporting journalists, rebuilding media and strengthening their autonomy in DR Congo: a complete programme to safeguard the right to free and reliable information.",
+    "items": [
+      {
+        "t": "Emergency assistance",
+        "d": "Immediate help for displaced or threatened journalists."
+      },
+      {
+        "t": "Equipment and media relaunch",
+        "d": "Replacing equipment and relaunching radio stations and newsrooms."
+      },
+      {
+        "t": "Protection and safety",
+        "d": "Physical and digital security for exposed professionals."
+      },
+      {
+        "t": "Capacity building",
+        "d": "Training in journalism, verification and digital tools."
+      },
+      {
+        "t": "Economic viability",
+        "d": "Helping media move towards sustainable models."
+      },
+      {
+        "t": "Advocacy and solidarity",
+        "d": "Mobilising international attention and resources."
+      }
+    ]
+  },
+  "stories": {
+    "title": "The voices of those who keep informing",
+    "text": "Portraits, testimonies and reports from journalists and media in Eastern DR Congo.",
+    "read": "Read the story →",
+    "items": [
+      {
+        "tag": "Portrait",
+        "t": "A community radio station back on air"
+      },
+      {
+        "tag": "Testimony",
+        "t": "Displaced reporter, lost equipment, mission intact"
+      },
+      {
+        "tag": "Report",
+        "t": "Reporting despite insecurity"
+      }
+    ]
+  },
+  "aid": {
+    "eyebrow": "For journalists and media",
+    "title": "Request support, in full confidentiality",
+    "text": "Your safety comes first. You can send a request without creating an account and be contacted through the channel you choose.",
+    "cta": "Open the secure form",
+    "steps": [
+      {
+        "t": "Describe your need.",
+        "d": "Only the information required."
+      },
+      {
+        "t": "Receive an anonymous tracking number.",
+        "d": "It replaces any account."
+      },
+      {
+        "t": "Get contacted securely.",
+        "d": "Signal or encrypted email."
+      }
+    ],
+    "form": {
+      "warning": "If you share this device or fear surveillance, use another device or leave this page with the button below.",
+      "quickExit": "Quick exit",
+      "needType": "Type of support",
+      "needs": {
+        "emergency": "Emergency aid",
+        "equipment": "Equipment replacement",
+        "relaunch": "Relaunching a media outlet",
+        "protection": "Protection and safety",
+        "training": "Training"
+      },
+      "province": "Province or area",
+      "name": "Name or pseudonym (optional)",
+      "description": "Describe your situation and your need",
+      "channel": "Preferred contact channel",
+      "channels": {
+        "signal": "Signal",
+        "email": "Email",
+        "phone": "Phone",
+        "whatsapp": "WhatsApp"
+      },
+      "contactValue": "Number or address to reach you",
+      "submit": "Send my request",
+      "sending": "Sending…",
+      "success": "Request received. Keep your tracking number:",
+      "errorInvalid": "Please check the fields (description of at least 20 characters).",
+      "errorLimit": "Too many requests from this device. Try again later.",
+      "errorServer": "Service temporarily unavailable. Try again later."
+    }
+  },
+  "support": {
+    "title": "A donation today, a voice that carries on tomorrow",
+    "text": "Your support funds emergency aid, equipment and the safety of journalists in Eastern DR Congo.",
+    "items": [
+      "Reporting equipment replaced",
+      "Digital security training",
+      "A community radio station relaunched"
+    ],
+    "note": "Your donation may contribute to these actions. How funds are used is published in our transparency reports.",
+    "soon": "Online donations will open very soon. To support the programme now (donation, partnership, sponsoring a media outlet), please contact us.",
+    "contact": "Contact us",
+    "give": "Donate"
+  },
+  "transparency": {
+    "title": "Transparency and accountability",
+    "text": "Every donation counts. Narrative and financial reports, public indicators and the use of funds will be open to all, with no personal data.",
+    "stats": [
+      "Journalists supported",
+      "Media relaunched",
+      "Trainings"
+    ]
+  },
+  "faq": {
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Who can request support?",
+        "a": "Congolese journalists and media affected by armed conflict and humanitarian crises in Eastern DR Congo: reporters, displaced journalists, community radio stations and newsrooms."
+      },
+      {
+        "q": "Is my request confidential?",
+        "a": "Yes, it is our priority. You can write without creating an account, share only the necessary information and choose a secure contact channel."
+      },
+      {
+        "q": "How can I support the programme?",
+        "a": "Through an online donation, a partnership or by sponsoring a media outlet. Every contribution funds emergency aid, equipment, protection and training."
+      },
+      {
+        "q": "Who runs Eastern Congo Media Relief?",
+        "a": "The programme is led by Media for Development, which mobilises international solidarity for journalists and media in Eastern DR Congo."
+      },
+      {
+        "q": "How can I see how donations are used?",
+        "a": "Narrative and financial reports and public indicators, with no personal data, are published on the Transparency page."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "text": "A question, a partnership, an offer of support? Write to us.",
+    "email": "Email address",
+    "missing": "Contact address to be set (NEXT_PUBLIC_CONTACT_EMAIL variable)."
+  },
+  "privacy": {
+    "title": "Privacy and data protection",
+    "text": "Draft version, to be validated by Media for Development.",
+    "items": [
+      {
+        "t": "Data collected",
+        "d": "For a support request: only the information you enter. No account is required."
+      },
+      {
+        "t": "Protection",
+        "d": "Personal information in a request is encrypted before being stored and accessible to a small number of named people."
+      },
+      {
+        "t": "Analytics",
+        "d": "No advertising tracking. No personal data is published."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Solidarity that protects those who inform us.",
+    "program": "The programme",
+    "by": "A programme of",
+    "byName": "Media for Development",
+    "privacy": "Privacy",
+    "rights": "© 2026 Eastern Congo Media Relief",
+    "group_programme": "The programme",
+    "group_inform": "Stay informed",
+    "group_act": "Take action",
+    "group_legal": "Information"
+  },
+  "ui": {
+    "home": "Home",
+    "readMore": "Read →",
+    "download": "Download",
+    "seeAll": "See all",
+    "aid": "Request support",
+    "mockup": "This form is not active yet: your message has not been sent.",
+    "sample": "Page being finalised: some information still needs to be added before publication.",
+    "email": "Email address",
+    "consent": "I agree to receive the newsletter and can unsubscribe at any time.",
+    "subscribe": "Subscribe",
+    "name": "Name",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send",
+    "tracking": "Tracking number",
+    "trackBtn": "Check my request status",
+    "monthly": "Monthly gift",
+    "once": "One-time gift",
+    "custom": "Other amount (USD)",
+    "donateBtn": "Donate",
+    "perMonth": "month",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "The page you requested does not exist or has moved.",
+    "live": "Live",
+    "offAir": "Off air",
+    "watchLive": "Watch live",
+    "sign": "Sign the petition",
+    "signAll": "Sign our petitions",
+    "signatures": "signatures",
+    "goal": "Goal",
+    "country": "Country (optional)",
+    "consentPetition": "I agree to my signature being counted in this petition."
+  },
+  "quick": {
+    "live": {
+      "t": "Live broadcasts",
+      "d": "Watch our shows and reports live."
+    },
+    "reports": {
+      "t": "Reports and investigations",
+      "d": "Investigations and field reports."
+    },
+    "petitions": {
+      "t": "Sign our petitions",
+      "d": "Add your voice for journalists."
+    }
+  }
+}

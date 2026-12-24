@@ -1,0 +1,41 @@
+@import "tailwindcss";
+@import "@fontsource-variable/montserrat";
+
+/* Charte Eastern Congo Media Relief (couleurs relevées sur le logo) */
+@theme inline {
+  --color-brand: #0086df;
+  --color-brand-dark: #005fa3;
+  --color-brand-navy: #0b2a4a;
+  --color-alert: #e31a20;
+  --color-surface: var(--surface);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-soft: var(--soft);
+  --font-sans: "Montserrat Variable", ui-sans-serif, system-ui, "Segoe UI", Arial, sans-serif;
+}
+
+:root {
+  --surface: #f5f9fd;
+  --card: #ffffff;
+  --ink: #0b2a4a;
+  --muted: #4a6178;
+  --line: #d6e4f1;
+  --soft: #e3f1fc;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface: #08182b;
+    --card: #0f2540;
+    --ink: #eaf3fb;
+    --muted: #9db4c9;
+    --line: #1e3a5c;
+    --soft: #0f2d4d;
+    color-scheme: dark;
+  }
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; }
+body { background: var(--surface); color: var(--ink); }
