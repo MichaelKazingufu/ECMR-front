@@ -140,6 +140,9 @@ importers:
       '@tiptap/extension-typography':
         specifier: 3.34.0
         version: 3.34.0(@tiptap/core@3.34.0(@tiptap/pm@3.34.0))
+      '@tiptap/extension-youtube':
+        specifier: ^3.34.0
+        version: 3.35.3(@tiptap/core@3.34.0(@tiptap/pm@3.34.0))
       '@tiptap/extensions':
         specifier: 3.34.0
         version: 3.34.0(@tiptap/core@3.34.0(@tiptap/pm@3.34.0))(@tiptap/pm@3.34.0)
@@ -1894,6 +1897,11 @@ packages:
     resolution: {integrity: sha512-4/Di2L96tCUo31SalwjeElOQC64bP2lIqXsruYNndo510fAkYEmzGHhfu4Eh0a4Z94lyA9BYI9zAgJS2yTdq8w==}
     peerDependencies:
       '@tiptap/core': 3.34.0
+
+  '@tiptap/extension-youtube@3.35.3':
+    resolution: {integrity: sha512-hhLrsK/1LYk//Xh6yFvnhuQMKqcpz3oAyk9S/vzzjuPaocOiwBj+Jxs/PBBWq/MgR0bBfGY3d/+/nBNyFWEusg==}
+    peerDependencies:
+      '@tiptap/core': 3.35.3
 
   '@tiptap/extensions@3.34.0':
     resolution: {integrity: sha512-VA5kMiyactt71jqyNrdVB8kyGeD35AvjhcL1bKf12+XTTXTtOJkhS2/IQhNYK4ooCW0bpmNiuBnrdFWaeXyUOg==}
@@ -5347,6 +5355,10 @@ snapshots:
       '@tiptap/core': 3.34.0(@tiptap/pm@3.34.0)
 
   '@tiptap/extension-underline@3.34.0(@tiptap/core@3.34.0(@tiptap/pm@3.34.0))':
+    dependencies:
+      '@tiptap/core': 3.34.0(@tiptap/pm@3.34.0)
+
+  '@tiptap/extension-youtube@3.35.3(@tiptap/core@3.34.0(@tiptap/pm@3.34.0))':
     dependencies:
       '@tiptap/core': 3.34.0(@tiptap/pm@3.34.0)
 

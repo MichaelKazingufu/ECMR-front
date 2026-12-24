@@ -85,7 +85,11 @@ export default function EditPostForm({post}:{post: GetSinglePostReturn}) {
 
                 const doc = parser.parseFromString(content!, 'text/html')
 
-                const thumbnail = doc.querySelector('img')?.getAttribute('src') ?? null
+                const img = doc.querySelector('img')?.getAttribute('src') ?? null
+
+                const split = img?.split('/')
+
+                const thumbnail = split && `${split[3]}/${split[4]}`
 
                 // if content is text, create the dto and submit
                 const payload = {
@@ -137,7 +141,11 @@ export default function EditPostForm({post}:{post: GetSinglePostReturn}) {
 
                 const doc = parser.parseFromString(content!, 'text/html')
 
-                const thumbnail = doc.querySelector('img')?.getAttribute('src') ?? null
+                const img = doc.querySelector('img')?.getAttribute('src') ?? null
+
+                const split = img?.split('/')
+
+                const thumbnail = split && `${split[3]}/${split[4]}`
 
                 // if content is text, create the dto and submit
                 const payload = {
@@ -228,8 +236,7 @@ export default function EditPostForm({post}:{post: GetSinglePostReturn}) {
                                 </SelectTrigger>
                                 </FormControl>
                                 <SelectContent>
-                                    <SelectItem  value={ContentType.PUBLICATION}>Article</SelectItem>
-                                    <SelectItem  value={ContentType.PRESSE}>Revue de presse</SelectItem>
+                                    <SelectItem  value={ContentType.TEXT}>Text</SelectItem>
                                     <SelectItem  value={ContentType.VIDEO}>Video</SelectItem>
                                 </SelectContent>
                             </Select>
