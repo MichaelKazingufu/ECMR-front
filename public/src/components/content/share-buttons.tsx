@@ -1,21 +1,10 @@
 "use client";
-
-import {
-  Facebook,
-  Linkedin,
-  Twitter,
-  Link2,
-  X,
-} from "lucide-react";
-import { Button } from "@/components/ui/button";
-import { toast } from "sonner";
-import { FaXTwitter, FaLinkedinIn, FaWhatsapp  } from "react-icons/fa6";
 import {
   FacebookShareButton,
   FacebookIcon,
   LinkedinShareButton,
   LinkedinIcon,
-  TwitterShareButton,
+  XShareButton,
   XIcon,
   WhatsappShareButton,
   WhatsappIcon,
@@ -34,7 +23,7 @@ export default function ShareButtons() {
   const postUrl = `${process.env.NEXT_PUBLIC_BASE_URL}${pathname}`;
 
   return (
-    <div className="flex gap-2">
+    <div className="flex items-center gap-1.5">
       <FacebookShareButton url={postUrl} >
         <FacebookIcon size={40}  className="rounded-lg"/>
       </FacebookShareButton>
@@ -47,9 +36,9 @@ export default function ShareButtons() {
         <LinkedinIcon size={40} className="rounded-lg" />
       </LinkedinShareButton>
 
-      <TwitterShareButton url={postUrl}>
+      <XShareButton url={postUrl}>
         <XIcon size={40} className="rounded-lg" />
-      </TwitterShareButton>
+      </XShareButton>
       <TelegramShareButton url={postUrl} >
         <TelegramIcon size={40} className="rounded-lg"/>
       </TelegramShareButton>

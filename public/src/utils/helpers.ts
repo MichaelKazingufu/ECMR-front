@@ -1,5 +1,7 @@
 // import { BlogType } from "./types"
 
+import { NewsArticle } from "@/types/external-content"
+
 // transform the name to avatar fallback
 export function getAvatarFallback(name: string){
     if(!name) return "?"
@@ -90,10 +92,10 @@ export function getErrorMessage(error: unknown, fallback = "something went wrong
 //     return topPosts    
 // }
 
-// export function getRecents(posts: BlogType[], popular: BlogType[]){
-//     const filtered = posts.filter(item =>
-//         !popular.some(smallItem => smallItem.id === item.id)
-//     );
+export function getRecents(posts: NewsArticle[], popular: NewsArticle[]){
+    const filtered = posts.filter(item =>
+        !popular.some(smallItem => smallItem.id === item.id)
+    );
 
-//     return filtered    
-// }
+    return filtered    
+}

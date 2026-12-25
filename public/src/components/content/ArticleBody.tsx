@@ -1,8 +1,8 @@
 "use client"
 
-import React, { useEffect } from 'react'
+import React from 'react'
 import Sidebar from './Sidebar'
-import { Eye, MessageCircle } from 'lucide-react'
+import { Eye } from 'lucide-react'
 import ShareButtons from './share-buttons'
 import BlogContent from './BlogContent'
 import { NewsArticle } from '@/types/external-content'
@@ -14,39 +14,52 @@ interface Props{
 
 export default function ArticleBody({post, popular }:Props) {
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
-        <article className="lg:col-span-2">
-            <div className="flex items-center gap-3 mb-4">
-                {/* <Badge className="bg-rose-600 text-white">{post.category}</Badge> */}
-                <h1 className="text-3xl md:text-4xl font-serif font-semibold">{post.title}</h1>
-            </div>
+    <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
+        <article className="overflow-hidden rounded-3xl border border-line bg-card shadow-[0_16px_50px_rgba(11,42,74,0.08)] lg:col-span-8">
+            <header className="px-6 pb-7 pt-7 sm:px-8 sm:pt-9 md:px-10">
+                {post.category && (
+                    <div className="mb-4 flex items-center gap-3">
+                        <span className="h-2 w-2 rounded-full bg-alert" />
+                        <span className="text-xs font-bold uppercase tracking-[0.18em] text-alert">{post.category}</span>
+                    </div>
+                )}
 
-            <div className="flex items-center justify-between text-sm text-muted-foreground mb-6">
-                <div className="flex items-center gap-4">
+                <h1 className="max-w-4xl text-lg font-extrabold leading-[1.12] tracking-tight text-ink sm:text-4xl md:text-[2.25rem]">
+                    {post.title}
+                </h1>
+
+                <div className="mt-7 flex flex-col gap-5 border-t border-line pt-5 sm:flex-row sm:items-center sm:justify-between">
                     <div className="flex items-center gap-3">
-                        <div className="h-8 w-8 rounded-full bg-emerald-600 flex items-center justify-center text-white font-semibold">A</div>
+                        <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-brand text-sm font-bold text-white shadow-sm">
+                            ECMR
+                        </div>
                         <div>
-                            <div className="text-xs">{post.publishedAt}</div>
+                            <div className="text-xs font-bold uppercase tracking-wide text-ink">Eastern Congo Media Relief</div>
+                            {post.publishedAt && (
+                                <time className="mt-0.5 block text-sm text-muted">{post.publishedAt}</time>
+                            )}
                         </div>
                     </div>
-                </div>
 
-                <div className="flex items-center gap-2">
-                <   ShareButtons/>
+                    <div className="flex items-center gap-4">
+                        {post.views && (
+                            <div className="flex items-center gap-1.5 rounded-full bg-soft px-3 py-2 text-sm font-semibold text-muted">
+                                <Eye className="h-4 w-4" />
+                                <span>{post.views}</span>
+                            </div>
+                        )}
+                        <ShareButtons />
+                    </div>
                 </div>
-                
+            </header>
+
+            <div className="px-6 pb-8 pt-7 sm:px-8 md:px-10 md:pb-12">
+                <BlogContent content={post.content} />
             </div>
-            <div className="flex items-center gap-4 mb-6">
-                <div className="flex items-center gap-1 text-sm text-muted-foreground">
-                    <Eye className="h-4 w-4" />
-                    <span>{post.views}</span>
-                </div>
-            </div>
-            <BlogContent content={post.content} />
         </article>
 
-        <aside className="lg:col-span-1">
-            <div className="lg:sticky lg:top-28">
+        <aside className="lg:col-span-4">
+            <div className="rounded-3xl border border-line bg-card p-5 shadow-sm lg:sticky lg:top-28 sm:p-6">
                 <Sidebar popular={popular} heading='MOST POPULAR' />
             </div>
         </aside>

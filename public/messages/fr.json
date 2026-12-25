@@ -238,6 +238,14 @@
     "group_act": "Agir",
     "group_legal": "Informations"
   },
+  "ReportsPage": {
+    "eyebrow": "Publications et ressources",
+    "title": "Rapports",
+    "loading": "Chargement des rapports…",
+    "error": "Impossible de charger les rapports. Veuillez réessayer.",
+    "empty": "Aucun rapport disponible pour le moment.",
+    "download": "Télécharger"
+  },
   "ui": {
     "home": "Accueil",
     "readMore": "Lire →",

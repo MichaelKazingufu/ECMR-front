@@ -104,14 +104,14 @@ export default function Page() {
             />
             <StatCard
               label="Histoires"
-              value={data?.publications ?? 0}
+              value={data?.stories ?? 0}
               href="/admin/posts"
               icon={<BookOpen className="size-5" />}
               accent="bg-chart-2/10 text-chart-2"
             />
             <StatCard
               label="Actualites"
-              value={data?.presse ?? 0}
+              value={data?.news ?? 0}
               href="/admin/posts"
               icon={<BookOpen className="size-5" />}
               accent="bg-chart-3/10 text-chart-3"

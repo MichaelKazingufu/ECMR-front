@@ -107,24 +107,6 @@ export function DataTable({posts, onDelete}: DataTableProps) {
       filterFn: exactFilter,
     },
     {
-      accessorKey: "author",
-      header: "Redacteur",
-      cell: ({ row }) => {
-        const author = row.getValue("author") as string
-        return <span className="font-medium">{author}</span>
-      },
-      filterFn: exactFilter,
-    },
-    {
-      accessorKey: "comments",
-      header: "commentaires",
-      cell: ({ row }) => {
-        const comments = row.getValue("comments") as string
-        return <span className="font-medium">{comments}</span>
-      },
-      filterFn: exactFilter,
-    },
-    {
       accessorKey: "views",
       header: "Vues",
       cell: ({ row }) => {

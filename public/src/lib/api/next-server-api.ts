@@ -4,7 +4,7 @@ const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL
 
 export const getActualites = async ()=>{
     try {
-        const response = await fetch(`${API_URL}/blogs/ACTUALITE`)
+        const response = await fetch(`${API_URL}/blogs/all/ACTUALITE`)
 
         if(!response.ok){
             notFound()
@@ -18,7 +18,7 @@ export const getActualites = async ()=>{
 
 export const getHistoires = async ()=>{
     try {
-        const response = await fetch(`${API_URL}/blogs/HISTOIRE`)
+        const response = await fetch(`${API_URL}/blogs/all/HISTOIRE`)
 
         if(!response.ok){
             notFound()
@@ -32,7 +32,7 @@ export const getHistoires = async ()=>{
 
 export const getReviews = async ()=>{
     try {
-        const response = await fetch(`${API_URL}blogs/presse`)
+        const response = await fetch(`${API_URL}/blogs/presse`)
 
         if(!response.ok){
             notFound()
@@ -46,7 +46,7 @@ export const getReviews = async ()=>{
 
 export const getVideos = async ()=>{
     try {
-        const response = await fetch(`${API_URL}blogs/video`)
+        const response = await fetch(`${API_URL}/blogs/video`)
 
         if(!response.ok){
             notFound()
@@ -58,9 +58,39 @@ export const getVideos = async ()=>{
     }
 } 
 
+export const getDownloadUrl = async (id: string)=>{
+    try {
+        const response = await fetch(`${API_URL}/cloudflare-r2/${id}/download`,{
+            credentials: 'include'
+        })
+
+        if(!response.ok){
+            notFound()
+        }
+
+        return await response.json()
+    } catch (error) {
+        notFound()
+    }
+} 
+export const getRapports = async ()=>{
+    try {
+        const response = await fetch(`${API_URL}/rapports`,{
+            credentials: 'include'
+        })
+
+        if(!response.ok){
+            notFound()
+        }
+
+        return await response.json()
+    } catch (error) {
+        notFound()
+    }
+} 
 export const getSingleTextPost = async (id: string)=>{
     try {
-        const response = await fetch(`${API_URL}blogs/${id}`,{
+        const response = await fetch(`${API_URL}/blogs/${id}`,{
             credentials: 'include'
         })
 
@@ -76,7 +106,7 @@ export const getSingleTextPost = async (id: string)=>{
 
 export const getSingleVideoPost = async (id: string)=>{
     try {
-        const response = await fetch(`${API_URL}blogs/video/${id}`,{
+        const response = await fetch(`${API_URL}/blogs/video/${id}`,{
             credentials: 'include'
         })
 

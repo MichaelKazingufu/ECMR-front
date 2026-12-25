@@ -50,7 +50,7 @@ export default async function LocaleLayout({ children, params }: { children: Rea
       <body className="font-sans antialiased">
         <a href="#contenu" className="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-2 focus:rounded focus:bg-brand focus:px-3 focus:py-2 focus:text-white">{nav("skip")}</a>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-        <NextIntlClientProvider messages={{ aid: messages.aid, ui: messages.ui } as never}>
+        <NextIntlClientProvider messages={{ aid: messages.aid, ui: messages.ui, ReportsPage: messages.ReportsPage } as never}>
           <Header />
           <main id="contenu">{children}</main>
           <Footer />

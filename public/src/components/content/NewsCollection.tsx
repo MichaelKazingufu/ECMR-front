@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Icon } from "@/components/Icons";
 import type { NewsArticle } from "@/types/external-content";
 import { dateFormater } from "@/utils/helpers";
+import { useRouter } from "next/navigation";
 
 export default function NewsCollection({
   items,
@@ -14,9 +15,7 @@ export default function NewsCollection({
   emptyMessage: string;
   errorMessage?: string;
 }) {
-  // if (errorMessage) {
-  //   return <div className="mx-auto max-w-3xl"><p role="alert" className="rounded-2xl border border-line bg-card p-6 text-center text-muted">{errorMessage}</p></div>;
-  // }
+  const router  = useRouter()
   if (!items.length) {
     return <div className="mx-auto max-w-3xl"><p className="rounded-2xl border border-line bg-card p-6 text-center text-muted">{emptyMessage}</p></div>;
   }
@@ -24,7 +23,10 @@ export default function NewsCollection({
   return (
     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((article) => (
-        <article key={article.id} className="overflow-hidden rounded-2xl border border-line bg-card shadow-sm">
+        <article 
+          key={article.id} 
+          className="overflow-hidden rounded-2xl border border-line bg-card shadow-sm" 
+          onClick={()=> router.push(`/actualites/${article.id}/${article.slug}`)}>
           {article.thumbnail && (
             <div className="relative aspect-video">
               <Image src={article.thumbnail} alt={article.title} fill unoptimized className="object-cover" />

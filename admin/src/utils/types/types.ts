@@ -195,8 +195,8 @@ export type CreateUserDto = {
 export type DashboardDataType ={
   totalUsers: number
   admins : number,
-  publications: number,
-  presse: number,
+  stories: number,
+  news: number,
   videoPosts : number,
   reports: number,
   categories : number

@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Icon } from "@/components/Icons";
 import type { NewsArticle, Story } from "@/types/external-content";
 import { dateFormater } from "@/utils/helpers";
+import { useRouter } from "next/navigation";
 
 export default function StoriesCollection({
   items,
@@ -12,6 +13,8 @@ export default function StoriesCollection({
   items: NewsArticle[];
   emptyMessage: string;
 }) {
+  const router = useRouter()
+
   if (!items.length) {
     return <div className="mx-auto max-w-3xl"><p className="rounded-2xl border border-line bg-card p-6 text-center text-muted">{emptyMessage}</p></div>;
   }
@@ -19,7 +22,11 @@ export default function StoriesCollection({
   return (
     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {items.map((story) => (
-        <article key={story.id} className="overflow-hidden rounded-2xl border border-line bg-card shadow-sm">
+        <article 
+          key={story.id} 
+          className="overflow-hidden rounded-2xl border border-line bg-card shadow-sm"
+          onClick={()=> router.push(`/histoires/${story.id}/${story.slug}`)}
+          >
           {story.thumbnail && (
             <div className="relative aspect-video">
               <Image src={story.thumbnail} alt={story.title} fill unoptimized className="object-cover" />

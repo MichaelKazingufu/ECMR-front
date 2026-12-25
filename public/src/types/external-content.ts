@@ -12,6 +12,7 @@ export interface NewsArticle {
   id: string;
   title: string;
   summary: string;
+  slug: string;
   content: string
   category: string
   thumbnail: string;

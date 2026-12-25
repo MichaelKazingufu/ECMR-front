@@ -2,9 +2,10 @@
 
 import React from "react"
 import Link from "next/link"
-import AsideArticle from "./aside-article"
-import { BlogType } from "@/utils/types"
+import Image from "next/image"
 import { dateFormater } from "@/utils/helpers"
+import { Icon } from "@/components/Icons"
+import { NewsArticle } from "@/types/external-content"
 
 interface PopularItem {
     id: string
@@ -18,28 +19,38 @@ interface PopularItem {
 }
 
 interface Props{
-    popular: BlogType[]
+    popular: NewsArticle[]
     heading: string
 }
 
 export default function Sidebar({ popular, heading }: Props) {
   return (
     <aside>
-      <div className="flex items-center gap-6 mb-6 ">
-        <div className="bg-black rounded-lg text-white px-4 py-2 font-semibold text-sm">{heading}</div>
-        <div className="flex-1 h-[2px] bg-stone-300" />
+      <div className="mb-6 flex items-center gap-4">
+        <div className="rounded-lg bg-brand-navy px-4 py-2 text-xs font-bold tracking-[0.12em] text-white">{heading}</div>
+        <div className="h-px flex-1 bg-line" />
       </div>
 
-      <div className="space-y-6">
+      <div className="space-y-1">
         {popular.map((p) => (
-            <Link key={p.id} href={`/blog/articles/${p.id}/${p.slug}`} className="flex items-start gap-4">
-                <div className="w-24 h-20 relative rounded-xl flex-shrink-0 overflow-hidden rounded">
-                    <img src={p.thumbnail} alt={p.title} className="object-cover w-full h-full" />
-                </div>
+            <Link key={p.id} href={`/actualites/${p.id}/${p.slug}`} className="group flex items-start gap-4 rounded-2xl p-2 transition-colors hover:bg-soft">
+                {p.thumbnail && (
+                    <div className="relative h-20 w-24 shrink-0 overflow-hidden rounded-xl bg-soft">
+                        <Image src={p.thumbnail} alt={p.title} fill unoptimized className="object-cover transition-transform duration-300 group-hover:scale-105" />
+                        {p.contentType === "VIDEO" && (
+                            <span aria-hidden="true" className="pointer-events-none absolute inset-0 flex items-center justify-center bg-black/30">
+                                <span className="relative flex h-11 w-11 items-center justify-center rounded-full bg-white/90 text-alert shadow-lg">
+                                    <span className="absolute inset-0 rounded-full bg-white/70 animate-ping" />
+                                    <Icon name="play" className="relative z-10 ml-1 h-6 w-6" />
+                                </span>
+                            </span>
+                        )}
+                    </div>
+                )}
 
-                <div>
-                    <p className="text-md font-bold leading-tight">{p.title}</p>
-                    <div className="text-sm text-muted-foreground mt-1">{dateFormater(p.publishedAt)}</div>
+                <div className="min-w-0 py-1">
+                    <p className="line-clamp-2 text-sm font-bold leading-snug text-ink transition-colors group-hover:text-brand">{p.title}</p>
+                    <div className="mt-2 text-xs font-medium text-muted">{dateFormater(p.publishedAt)}</div>
                 </div>
             </Link>
         ))}
