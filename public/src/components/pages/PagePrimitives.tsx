@@ -113,14 +113,18 @@ export function SplitFeature({
   href,
   label,
 }: {
-  title: string;
-  text: string;
-  image: string;
+  title?: string;
+  text?: string;
+  image?: string;
   bullets?: string[];
   reverse?: boolean;
   href?: string;
   label?: string;
 }) {
+  if (typeof title !== "string" || typeof text !== "string" || typeof image !== "string") {
+    throw new Error("SplitFeature requires title, text, and image.");
+  }
+
   return (
     <ContentSection>
       <div className="grid items-center gap-10 lg:grid-cols-2">
@@ -151,7 +155,11 @@ export function TimelineList({ items }: { items: { year: string; title: string; 
   );
 }
 
-export function CallToAction({ title, text, href, label }: { title: string; text: string; href: string; label: string }) {
+export function CallToAction({ title, text, href, label }: { title?: string; text?: string; href?: string; label?: string }) {
+  if (typeof title !== "string" || typeof text !== "string" || typeof href !== "string" || typeof label !== "string") {
+    throw new Error("CallToAction requires title, text, href, and label.");
+  }
+
   return (
     <section className="mx-auto max-w-6xl px-4 py-14">
       <div className="rounded-3xl bg-gradient-to-r from-brand-dark to-brand-navy p-8 text-center text-white sm:p-12">

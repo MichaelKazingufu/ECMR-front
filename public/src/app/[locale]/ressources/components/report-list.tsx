@@ -4,10 +4,11 @@ import { useEffect, useState } from "react"
 import { Download, FileText, Loader2 } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { getDownloadUrl, getRapports } from "@/lib/api/next-server-api"
+import type { ReportDocument } from "@/types/external-content"
 
 export function ReportList() {
   const t = useTranslations("ReportsPage")
-  const [reports, setReports] = useState<RapportsDataTable[]>([])
+  const [reports, setReports] = useState<ReportDocument[]>([])
   const [loading, setLoading] = useState(true)
   const [isDownloading, setIsDownloading] = useState(false)
   const [hasError, setHasError] = useState(false)

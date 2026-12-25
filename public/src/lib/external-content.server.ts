@@ -1,6 +1,6 @@
 import "server-only";
 import { z } from "zod";
-import type { ApiCollection, ApiLoadError, NewsArticle, Resource, Story } from "@/types/external-content";
+import type { ApiCollection, ApiLoadError, NewsSummary, Resource, Story } from "@/types/external-content";
 
 const httpUrl = z.string().url().refine((value) => /^https?:\/\//i.test(value));
 const endpointSchema = httpUrl;
@@ -15,7 +15,7 @@ const storySchema = z.object({
   publishedAt: z.string().optional(),
 });
 
-const newsArticleSchema = z.object({
+const newsSummarySchema = z.object({
   id: z.string().min(1),
   title: z.string().min(1),
   summary: z.string(),
@@ -91,8 +91,8 @@ export function getStories(locale: string): Promise<ApiCollection<Story>> {
   return fetchCollection(process.env.STORIES_API_URL, "STORIES_API_URL", "Stories", storySchema, locale);
 }
 
-export function getNews(locale: string): Promise<ApiCollection<NewsArticle>> {
-  return fetchCollection(process.env.NEWS_API_URL, "NEWS_API_URL", "News", newsArticleSchema, locale);
+export function getNews(locale: string): Promise<ApiCollection<NewsSummary>> {
+  return fetchCollection(process.env.NEWS_API_URL, "NEWS_API_URL", "News", newsSummarySchema, locale);
 }
 
 export function getResources(locale: string): Promise<ApiCollection<Resource>> {

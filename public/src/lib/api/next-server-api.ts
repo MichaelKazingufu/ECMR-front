@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation"
+import type { ReportDocument } from "@/types/external-content"
 
 const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL
 
@@ -73,7 +74,7 @@ export const getDownloadUrl = async (id: string)=>{
         notFound()
     }
 } 
-export const getRapports = async ()=>{
+export const getRapports = async (): Promise<ReportDocument[]>=>{
     try {
         const response = await fetch(`${API_URL}/rapports`,{
             credentials: 'include'

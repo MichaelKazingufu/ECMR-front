@@ -21,6 +21,20 @@ export interface NewsArticle {
   views: string
 }
 
+export interface NewsSummary {
+  id: string;
+  title: string;
+  summary: string;
+  category?: string;
+  imageUrl?: string;
+  publishedAt?: string;
+}
+
+export interface ReportDocument {
+  id: string;
+  fileName: string;
+}
+
 export interface Resource {
   id: string;
   title: string;
