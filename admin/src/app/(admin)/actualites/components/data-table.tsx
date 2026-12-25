@@ -161,7 +161,7 @@ export function DataTable({posts, onDelete}: DataTableProps) {
               <span className="sr-only">Edit user</span>
             </Button>
             <CustomAlertDialog
-                postId={post.id}
+                // postId={post.id}
                 trigger={
                     <Button
                       variant="ghost"
@@ -178,7 +178,7 @@ export function DataTable({posts, onDelete}: DataTableProps) {
                 description="Cette action est irreversible et entrainera la suppression complete de cet article. êtes - vous sûr de continuer ?"
                 cancelText='Annuller'
                 actionText='Supprimer'
-                onAction={(id) => handleDelete(id)}
+                // onAction={(id) => handleDelete(id)}
             />
             
           </div>

@@ -16,7 +16,7 @@ export async function PageHero({ hero, crumbs }: { hero: PageDef["hero"]; crumbs
   const ui = await getTranslations("ui");
   return (
     <section className="relative isolate overflow-hidden bg-brand-navy text-white">
-      {hero.image && <Img name={hero.image} ratio="absolute inset-0" className="opacity-40" priority />}
+      {/* {hero.image && <Img name={hero.image} ratio="absolute inset-0" className="opacity-40" priority />} */}
       <div className="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/85 to-brand-dark/40" />
       <div className="relative mx-auto max-w-6xl px-4 py-14 sm:py-20">
         <nav aria-label="Breadcrumb" className="mb-4 text-xs text-white/75">
