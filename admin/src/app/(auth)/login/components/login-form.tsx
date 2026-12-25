@@ -53,9 +53,9 @@ export function LoginForm() {
   const onSubmit = async (data: LoginFormValues) =>{
     try {
       
-      const dataClean = await cleanData(data)
+      // const dataClean = await cleanData(data)
   
-      const user = await dispatch(login(dataClean)).unwrap()
+      const user = await dispatch(login(data)).unwrap()
   
       form.reset()
   

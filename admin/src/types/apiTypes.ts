@@ -1,4 +1,4 @@
-import { NetworkEnum, OrderStatus, PaymentStatus, Role } from "@/enums"
+import {  OrderStatus,  Role } from "@/utils/enums"
 import { string } from "zod"
 
 
@@ -317,32 +317,4 @@ export type UserProfileType = {
 
 export type ExportPayloadType = "orders" | "clients" | "washers"
 
-export interface PaiementStateType extends PaiementDataType{
-    loading: boolean,
-    error: string | null,
-}
 
-export interface PaiementDataType{
-    totalRevenue: number,
-    totalPayments: number,
-    successPayments: number,
-    failedPayments: number,
-    pendingPayments: number,
-    payments: PayementsType[]
-}
-
-export type PayementsType = {
-    id: string,
-    transactionId: string
-    amount: number
-    currency: string
-    statusId: PaymentStatus
-    paymentMethod: NetworkEnum
-    date: string
-    client: {
-        name: string
-        telephone: string
-        email: string
-        photoPath: string | null
-    }
-}
