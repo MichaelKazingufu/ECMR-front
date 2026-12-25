@@ -78,12 +78,12 @@ export function DropzoneUpload({setFile, fileSrc}:{setFile: (file: File)=> void,
                     {(file.file.size / (1024 * 1024)).toFixed(2)} MB
                   </p>
                 </div>
-                <DropzoneRemoveFile
+                {/* <DropzoneRemoveFile
                   variant="ghost"
                   className="shrink-0 hover:outline"
                 >
                   <Trash2Icon className="size-4" />
-                </DropzoneRemoveFile>
+                </DropzoneRemoveFile> */}
               </div>
             </DropzoneFileListItem>
           ))}
