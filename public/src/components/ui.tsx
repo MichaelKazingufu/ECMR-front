@@ -19,7 +19,7 @@ export async function PageHero({ hero, crumbs }: { hero: PageDef["hero"]; crumbs
       {/* {hero.image && <Img name={hero.image} ratio="absolute inset-0" className="opacity-40" priority />} */}
       <div className="absolute inset-0 bg-gradient-to-r from-brand-navy via-brand-navy/85 to-brand-dark/40" />
       <div className="relative mx-auto max-w-6xl px-4 py-14 sm:py-20">
-        <nav aria-label="Breadcrumb" className="mb-4 text-xs text-white/75">
+        <nav aria-label={ui("breadcrumb")} className="mb-4 text-xs text-white/75">
           <Link href="/" className="hover:underline">{ui("home")}</Link>
           {crumbs.map((c) => (
             <span key={c.label}> / {c.href ? <Link href={c.href} className="hover:underline">{c.label}</Link> : <span className="text-white">{c.label}</span>}</span>

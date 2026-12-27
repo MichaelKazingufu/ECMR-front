@@ -3,6 +3,7 @@
 import React from "react"
 import Link from "next/link"
 import Image from "next/image"
+import { useLocale } from "next-intl"
 import { dateFormater } from "@/utils/helpers"
 import { Icon } from "@/components/Icons"
 import { NewsArticle } from "@/types/external-content"
@@ -24,6 +25,8 @@ interface Props{
 }
 
 export default function Sidebar({ popular, heading }: Props) {
+  const locale = useLocale()
+
   return (
     <aside>
       <div className="mb-6 flex items-center gap-4">
@@ -50,7 +53,7 @@ export default function Sidebar({ popular, heading }: Props) {
 
                 <div className="min-w-0 py-1">
                     <p className="line-clamp-2 text-sm font-bold leading-snug text-ink transition-colors group-hover:text-brand">{p.title}</p>
-                    <div className="mt-2 text-xs font-medium text-muted">{dateFormater(p.publishedAt)}</div>
+                    <div className="mt-2 text-xs font-medium text-muted">{dateFormater(p.publishedAt, locale)}</div>
                 </div>
             </Link>
         ))}

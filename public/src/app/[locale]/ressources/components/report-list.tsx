@@ -28,7 +28,7 @@ export function ReportList() {
         document.body.removeChild(link);
         setIsDownloading(false)
     } catch (error) {
-        alert('error occured when downloading')
+        alert(t("downloadError"))
         setIsDownloading(false)
     }
   }

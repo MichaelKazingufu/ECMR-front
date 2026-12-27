@@ -6,6 +6,7 @@ const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL
 export const getActualites = async ()=>{
     try {
         const response = await fetch(`${API_URL}/blogs/all/ACTUALITE`)
+        console.log('actualites ',response)
 
         if(!response.ok){
             notFound()

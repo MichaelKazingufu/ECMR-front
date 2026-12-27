@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import { useLocale } from "next-intl";
 import { Icon } from "@/components/Icons";
 import type { NewsArticle } from "@/types/external-content";
 import { dateFormater } from "@/utils/helpers";
@@ -16,6 +17,7 @@ export default function NewsCollection({
   errorMessage?: string;
 }) {
   const router  = useRouter()
+  const locale = useLocale()
   if (!items.length) {
     return <div className="mx-auto max-w-3xl"><p className="rounded-2xl border border-line bg-card p-6 text-center text-muted">{emptyMessage}</p></div>;
   }
@@ -41,7 +43,7 @@ export default function NewsCollection({
             </div>
           )}
           <div className="p-5">
-            {(article.category || article.publishedAt) && <p className="text-xs font-semibold uppercase text-alert">{article.category}{article.category && article.publishedAt ? " · " : ""}{article.publishedAt && <time>{dateFormater(article.publishedAt)}</time>}</p>}
+            {(article.category || article.publishedAt) && <p className="text-xs font-semibold uppercase text-alert">{article.category}{article.category && article.publishedAt ? " · " : ""}{article.publishedAt && <time>{dateFormater(article.publishedAt, locale)}</time>}</p>}
             <h2 className="mt-1 text-lg font-bold">{article.title}</h2>
             <p className="mt-2 text-sm text-muted">{article.summary}</p>
           </div>

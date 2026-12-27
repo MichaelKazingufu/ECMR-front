@@ -1,7 +1,6 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 import pagesFr from "../../messages/pages.json";
 import pagesEn from "../../messages/pages.en.json";
-import { deepMerge } from "./merge";
 
 export type Item = { title: string; text?: string; image?: string; tag?: string; meta?: string; href?: string };
 export type Block = { type: string; title?: string; text?: string; tone?: "soft"; [k: string]: any };
@@ -14,9 +13,25 @@ export type PageDef = {
   blocks: Block[];
 };
 
+function mergeLocalizedContent(base: any, over: any): any {
+  if (over === undefined) return base;
+  if (Array.isArray(over)) {
+    const original = Array.isArray(base) ? base : [];
+    return Array.from({ length: Math.max(original.length, over.length) }, (_, index) =>
+      index < over.length ? mergeLocalizedContent(original[index], over[index]) : original[index],
+    );
+  }
+  if (over && typeof over === "object") {
+    const merged = { ...(base ?? {}) };
+    for (const key of Object.keys(over)) merged[key] = mergeLocalizedContent(base?.[key], over[key]);
+    return merged;
+  }
+  return over;
+}
+
 /** Contenu des pages (messages/pages.json = français ; pages.en.json = traductions anglaises, avec repli sur le français). */
 export function getPages(locale: string): Record<string, PageDef> {
-  return (locale === "en" ? deepMerge(pagesFr, pagesEn) : pagesFr) as any;
+  return (locale === "en" ? mergeLocalizedContent(pagesFr, pagesEn) : pagesFr) as any;
 }
 
 export const pageKeys = () => Object.keys(pagesFr).filter((k) => !k.startsWith("_"));

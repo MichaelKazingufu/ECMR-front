@@ -1,6 +1,7 @@
 "use client"
 
 import React from 'react'
+import { useTranslations } from 'next-intl'
 import Sidebar from './Sidebar'
 import { Eye } from 'lucide-react'
 import ShareButtons from './share-buttons'
@@ -13,6 +14,8 @@ interface Props{
 }
 
 export default function ArticleBody({post, popular }:Props) {
+  const t = useTranslations("ui")
+
   return (
     <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
         <article className="overflow-hidden rounded-3xl border border-line bg-card shadow-[0_16px_50px_rgba(11,42,74,0.08)] lg:col-span-8">
@@ -60,7 +63,7 @@ export default function ArticleBody({post, popular }:Props) {
 
         <aside className="lg:col-span-4">
             <div className="rounded-3xl border border-line bg-card p-5 shadow-sm lg:sticky lg:top-28 sm:p-6">
-                <Sidebar popular={popular} heading='MOST POPULAR' />
+                <Sidebar popular={popular} heading={t("mostPopular")} />
             </div>
         </aside>
     </div>

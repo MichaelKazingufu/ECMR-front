@@ -1,4 +1,654 @@
 {
+ "_home": {
+  "blocks": [
+   {
+    "title": "The voices of those who keep reporting",
+    "text": "Portraits, testimonies and reports from journalists and media in Eastern DR Congo."
+   },
+   {
+    "title": "Programme news"
+   }
+  ]
+ },
+ "a-propos": {
+  "crumb": "About us",
+  "hero": {
+   "eyebrow": "Who we are",
+   "title": "International solidarity for those who keep us informed",
+   "text": "Mobilising support to relaunch, rebuild and strengthen the resilience of journalists and media in Eastern DR Congo."
+  },
+  "blocks": [
+   {
+    "title": "Our mission",
+    "text": "We support the relaunch and reconstruction of media outlets and information professionals affected by armed conflict and the humanitarian crisis in Eastern DR Congo.",
+    "bullets": [
+     "Protect people",
+     "Get media outlets back up and running",
+     "Make their cause heard around the world"
+    ]
+   },
+   {
+    "title": "Our values",
+    "items": [
+     { "title": "Solidarity", "text": "Working together and staying close to people's needs." },
+     { "title": "Protection", "text": "People's safety comes first." },
+     { "title": "Independence", "text": "Defending free and reliable information." },
+     { "title": "Transparency", "text": "Being accountable for every contribution received." }
+    ]
+   },
+   {
+    "title": "Our journey",
+    "items": [
+     { "year": "Step 1", "title": "The situation", "text": "Newsrooms stripped bare, journalists displaced, radio stations silenced." },
+     { "year": "Step 2", "title": "A programme", "text": "A six-part response established by Media for Development." },
+     { "year": "Step 3", "title": "A collective effort", "text": "Calling on donors, partners and citizens to support the media." }
+    ]
+   },
+   {
+    "title": "A programme led by Media for Development",
+    "text": "Media for Development mobilises international solidarity in support of journalists and media in Eastern DR Congo.",
+    "label": "Contact us"
+   },
+   {
+    "text": "Without journalists, there is no free information."
+   },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "programme": {
+  "crumb": "Programme",
+  "hero": {
+   "eyebrow": "The programme",
+   "title": "A six-part response, from emergency aid to advocacy",
+   "text": "Protecting people, getting media back up and running, providing training, building sustainable newsrooms and making their cause heard."
+  },
+  "blocks": [
+   { "title": "Our six areas of action" },
+   {
+    "title": "How it works",
+    "items": [
+     { "title": "A request", "text": "A journalist or media outlet contacts us confidentially." },
+     { "title": "An assessment", "text": "We assess the need and the security situation." },
+     { "title": "Support", "text": "Assistance, equipment, training or guidance." },
+     { "title": "Follow-up", "text": "We measure the impact and report to donors." }
+    ]
+   },
+   {
+    "title": "Are you a journalist or media manager?",
+    "text": "Your request is confidential and no account is required.",
+    "label": "Request support"
+   }
+  ]
+ },
+ "programme/urgence": {
+  "crumb": "Emergency assistance",
+  "card": {
+   "title": "Emergency assistance",
+   "text": "Immediate support for displaced or threatened journalists.",
+   "tag": "Area 1"
+  },
+  "hero": {
+   "eyebrow": "Area 1 of 6",
+   "title": "Emergency assistance",
+   "text": "Immediate support for displaced or threatened journalists."
+  },
+  "blocks": [
+   {
+    "title": "What we do",
+    "text": "We provide immediate assistance to displaced or threatened journalists, including financial and logistical support, temporary accommodation, safe transport and referrals to support services.",
+    "bullets": [
+     "Emergency financial and logistical assistance",
+     "Temporary accommodation and safe transport",
+     "Referrals to support services"
+    ]
+   },
+   {
+    "title": "Our activities",
+    "items": [
+     { "title": "Rapid needs assessment", "text": "Identifying immediate needs and assessing the security situation of the person or media outlet." },
+     { "title": "One-off assistance", "text": "Emergency financial or logistical support for transport, accommodation or essential needs." },
+     { "title": "Partner referrals", "text": "Connecting people with specialist organisations based on their needs." }
+    ]
+   },
+   { "title": "Other areas of action" },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "programme/relevement": {
+  "crumb": "Media recovery",
+  "card": {
+   "title": "Media recovery",
+   "text": "Replacing equipment and getting radio stations and newsrooms back up and running.",
+   "tag": "Area 2"
+  },
+  "hero": {
+   "eyebrow": "Area 2 of 6",
+   "title": "Media recovery",
+   "text": "Replacing equipment and getting radio stations and newsrooms back up and running."
+  },
+  "blocks": [
+   {
+    "title": "What we do",
+    "text": "We replace lost or destroyed equipment and help radio stations and newsrooms resume operations, from the studio to the airwaves.",
+    "bullets": [
+     "Reporting and broadcasting equipment",
+     "Studio and premises rehabilitation",
+     "Relaunching community radio stations"
+    ]
+   },
+   {
+    "title": "Our activities",
+    "items": [
+     { "title": "Inventory of lost equipment", "text": "Identifying stolen, destroyed or damaged equipment and prioritising replacements." },
+     { "title": "Purchase and distribution", "text": "Acquiring and providing the reporting and broadcasting equipment needed." },
+     { "title": "Getting stations back on air", "text": "Providing technical support to resume broadcasts and newsroom operations." }
+    ]
+   },
+   { "title": "Other areas of action" },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "programme/protection": {
+  "crumb": "Protection and safety",
+  "card": {
+   "title": "Protection and safety",
+   "text": "Physical and digital security for media professionals at risk.",
+   "tag": "Area 3"
+  },
+  "hero": {
+   "eyebrow": "Area 3 of 6",
+   "title": "Protection and safety",
+   "text": "Physical and digital security for media professionals at risk."
+  },
+  "blocks": [
+   {
+    "title": "What we do",
+    "text": "We strengthen the physical and digital security of journalists and at-risk teams through training, appropriate tools and clear protocols.",
+    "bullets": [
+     "Digital security training",
+     "Encrypted communication tools",
+     "Security protocols for teams"
+    ]
+   },
+   {
+    "title": "Our activities",
+    "items": [
+     { "title": "Security audit", "text": "Assessing the physical and digital risks faced by each team." },
+     { "title": "Practical training", "text": "Workshops on digital security, encrypted communications and source protection." },
+     { "title": "Follow-up on sensitive cases", "text": "Confidential support for at-risk situations and referrals to appropriate assistance." }
+    ]
+   },
+   { "title": "Other areas of action" },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "programme/capacites": {
+  "crumb": "Capacity building",
+  "card": {
+   "title": "Capacity building",
+   "text": "Training in journalism, fact-checking and digital tools.",
+   "tag": "Area 4"
+  },
+  "hero": {
+   "eyebrow": "Area 4 of 6",
+   "title": "Capacity building",
+   "text": "Training in journalism, fact-checking and digital tools."
+  },
+  "blocks": [
+   {
+    "title": "What we do",
+    "text": "We provide training in journalism, fact-checking and digital tools, alongside peer-to-peer support.",
+    "bullets": [
+     "Journalism and fact-checking workshops",
+     "Multimedia and mobile production",
+     "Peer mentoring"
+    ]
+   },
+   {
+    "title": "Our activities",
+    "items": [
+     { "title": "In-person sessions", "text": "Practical workshops in journalism, fact-checking and multimedia production." },
+     { "title": "Online modules", "text": "Resources to follow remotely and at your own pace." },
+     { "title": "Downloadable resources", "text": "Free practical guides and fact sheets." }
+    ]
+   },
+   { "title": "Other areas of action" },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "programme/viabilite": {
+  "crumb": "Economic sustainability",
+  "card": {
+   "title": "Economic sustainability",
+   "text": "Helping media outlets build sustainable business models.",
+   "tag": "Area 5"
+  },
+  "hero": {
+   "eyebrow": "Area 5 of 6",
+   "title": "Economic sustainability",
+   "text": "Helping media outlets build sustainable business models."
+  },
+  "blocks": [
+   {
+    "title": "What we do",
+    "text": "We help media outlets build stronger business models through planning, revenue diversification, management and digital tools.",
+    "bullets": [
+     "Media development plans",
+     "Revenue diversification",
+     "Management and digital tools"
+    ]
+   },
+   {
+    "title": "Our activities",
+    "items": [
+     { "title": "Business assessment", "text": "Reviewing each media outlet's financial situation and sources of revenue." },
+     { "title": "Tailored support", "text": "Helping each media outlet develop a suitable growth plan." },
+     { "title": "Connecting with funders", "text": "Presenting media outlets to foundations and donors who may be able to support them." }
+    ]
+   },
+   { "title": "Other areas of action" },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "programme/plaidoyer": {
+  "crumb": "Advocacy and solidarity",
+  "card": {
+   "title": "Advocacy and solidarity",
+   "text": "Mobilising international attention and resources.",
+   "tag": "Area 6"
+  },
+  "hero": {
+   "eyebrow": "Area 6 of 6",
+   "title": "Advocacy and solidarity",
+   "text": "Mobilising international attention and resources."
+  },
+  "blocks": [
+   {
+    "title": "What we do",
+    "text": "We raise awareness of the situation facing journalists and media in Eastern DR Congo among institutions, donors and the international press through stories and meetings.",
+    "bullets": [
+     "Documentaries and awareness campaigns",
+     "Dialogue with institutions and donors",
+     "An international press solidarity network"
+    ]
+   },
+   {
+    "title": "Our activities",
+    "items": [
+     { "title": "Creating content", "text": "Documentaries, reports and awareness campaigns." },
+     { "title": "International meetings", "text": "Dialogue with institutions, donors and press freedom organisations." },
+     { "title": "Monitoring and alerts", "text": "Monitoring the situation of journalists and sharing alerts with partners." }
+    ]
+   },
+   { "title": "Other areas of action" },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "histoires": {
+  "crumb": "Stories",
+  "hero": {
+   "eyebrow": "Stories",
+   "title": "The voices of those who keep reporting",
+   "text": "Portraits, testimonies and reports from journalists and media in Eastern DR Congo."
+  },
+  "blocks": [
+   {
+    "empty": "The first portraits and testimonies will be published soon, with the safety of everyone involved in mind."
+   },
+   {
+    "title": "Do you have a story to share?",
+    "text": "Get in touch and we will discuss it with you, with your safety in mind.",
+    "label": "Contact us"
+   }
+  ]
+ },
+ "actualites": {
+  "crumb": "News",
+  "hero": {
+   "eyebrow": "News",
+   "title": "The latest programme news",
+   "text": "Announcements, activities, statements and reports."
+  },
+  "blocks": [
+   {
+    "empty": "Programme news, announcements, activities, statements and reports will be published here."
+   },
+   {
+    "title": "Get programme updates",
+    "text": "A regular newsletter, with no spam."
+   }
+  ]
+ },
+ "ressources": {
+  "crumb": "Resources",
+  "hero": {
+   "eyebrow": "Resources",
+   "title": "Training for professional journalism",
+   "text": "Free resources to help journalists and media professionals develop their skills and work safely."
+  },
+  "blocks": [
+   {
+    "title": "Browse by topic",
+    "items": [
+     { "title": "Digital security", "text": "Protect your communications and sources." },
+     { "title": "Training", "text": "Journalism, fact-checking and mobile production." },
+     { "title": "Reports", "text": "Programme studies and reports." },
+     { "title": "Tools", "text": "Recommended applications and software." }
+    ]
+   },
+   {
+    "title": "Documents to download",
+    "paragraphs": [
+     "Guides, practical fact sheets and reports will be published here as they become available."
+    ]
+   },
+   {
+    "title": "Are you a journalist or media manager?",
+    "text": "Your request is confidential and no account is required.",
+    "label": "Request support"
+   }
+  ]
+ },
+ "transparence": {
+  "crumb": "Transparency",
+  "hero": {
+   "eyebrow": "Transparency",
+   "title": "Transparency and accountability",
+   "text": "Every contribution counts. We report on the support we receive and the work we do."
+  },
+  "blocks": [
+   {
+    "title": "What we will publish",
+    "text": "This information will be available to everyone as soon as activities begin.",
+    "items": [
+     { "title": "Public indicators", "text": "The number of journalists supported, media outlets relaunched and trainings delivered." },
+     { "title": "Narrative reports", "text": "Regular updates on programme activities and results." },
+     { "title": "Financial reports", "text": "Where the funding comes from and how it is used." },
+     { "title": "Data protection", "text": "No personal data is published." }
+    ]
+   },
+   {
+    "title": "First reports coming soon",
+    "paragraphs": [
+     "The first narrative and financial reports will be published here as soon as they are available."
+    ]
+   },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "aide/suivi": {
+  "crumb": "Track a request",
+  "hero": {
+   "eyebrow": "Request support",
+   "title": "Track my request",
+   "text": "Enter your anonymous tracking number to check the status of your request."
+  },
+  "blocks": [
+   {},
+   {
+    "title": "Questions about tracking",
+    "items": [
+     { "q": "I have lost my tracking number.", "a": "Contact us through a secure channel and describe your request without sharing sensitive information." },
+     { "q": "How long will it take to get a response?", "a": "Response times depend on the type of request. The team will let you know during the first contact." }
+    ]
+   }
+  ]
+ },
+ "aide/criteres": {
+  "crumb": "Eligibility",
+  "hero": {
+   "eyebrow": "Request support",
+   "title": "Who can request support?",
+   "text": "Eligibility criteria and what to expect when you make a request."
+  },
+  "blocks": [
+   {
+    "title": "Who can benefit",
+    "items": [
+     { "title": "Journalists", "text": "Reporters, freelancers and displaced journalists." },
+     { "title": "Media outlets", "text": "Community radio stations, newsrooms and online media." },
+     { "title": "Media professionals", "text": "Technicians, photographers and production teams." }
+    ]
+   },
+   {
+    "title": "What to expect",
+    "items": [
+     { "title": "Complete the form", "text": "No account is needed; provide only essential information." },
+     { "title": "Receive a number", "text": "You will get an anonymous tracking number." },
+     { "title": "Your request is reviewed", "text": "A small, trained team will review your case." },
+     { "title": "We contact you", "text": "We will use the channel you selected." }
+    ]
+   },
+   {
+    "title": "Ready to make a request?",
+    "text": "It is confidential and free.",
+    "label": "Open the form"
+   }
+  ]
+ },
+ "soutenir": {
+  "crumb": "Support",
+  "hero": {
+   "eyebrow": "Support us",
+   "title": "A donation today, a voice that carries on tomorrow",
+   "text": "Three ways to make a difference: donate, become a partner or sponsor a media outlet."
+  },
+  "blocks": [
+   {
+    "title": "How to support us",
+    "items": [
+     { "title": "Make a donation", "text": "Give online, once or monthly.", "tag": "Donation" },
+     { "title": "Become a partner", "text": "For foundations, businesses and organisations.", "tag": "Partnership" },
+     { "title": "Sponsor a media outlet", "text": "Provide ongoing support to a media outlet.", "tag": "Sponsorship" }
+    ]
+   },
+   {
+    "title": "Frequently asked questions",
+    "items": [
+     { "q": "What are donations used for?", "a": "They fund emergency assistance, equipment, protection and training. How funds are used is published." },
+     { "q": "Can I get a receipt?", "a": "Receipt arrangements depend on the legal entity receiving the funds and will be confirmed before online donations open." }
+    ]
+   }
+  ]
+ },
+ "soutenir/don": {
+  "crumb": "Donations",
+  "hero": {
+   "eyebrow": "Support us",
+   "title": "Make a donation",
+   "text": "Your support helps fund emergency assistance, equipment and the safety of journalists."
+  },
+  "blocks": [
+   {
+    "title": "Online donations will open soon",
+    "paragraphs": [
+     "Online payment is not yet available. To support the programme now through a donation, partnership or media sponsorship, please contact us."
+    ]
+   },
+   {
+    "title": "Support us today",
+    "text": "Our team will get back to you and explain how to proceed.",
+    "label": "Contact us"
+   },
+   {
+    "title": "Your donation can help provide",
+    "items": [
+     { "title": "Replacement equipment", "text": "Cameras, microphones and computers." },
+     { "title": "Training", "text": "Digital security and journalism." },
+     { "title": "A radio station back on air", "text": "Restoring a station's broadcasting service." }
+    ]
+   },
+   {
+    "title": "Questions about donations",
+    "items": [
+     { "q": "Is my payment secure?", "a": "Payments will be processed by a certified payment provider. Details will be confirmed before online donations open." },
+     { "q": "Can I stop a monthly donation?", "a": "Yes, at any time, in accordance with the terms that will be provided." }
+    ]
+   }
+  ]
+ },
+ "soutenir/partenariat": {
+  "crumb": "Partnership",
+  "hero": {
+   "eyebrow": "Support us",
+   "title": "Become a partner",
+   "text": "Foundations, businesses, media and organisations: let's work together."
+  },
+  "blocks": [
+   {
+    "title": "Why partner with us",
+    "text": "A partnership gives you a practical way to support freedom of information.",
+    "bullets": [
+     "Measurable, published impact",
+     "Visibility across an international network",
+     "Jointly developed activities"
+    ]
+   },
+   {
+    "title": "Types of partners",
+    "items": [
+     { "title": "Foundations", "text": "Multi-year funding." },
+     { "title": "Businesses", "text": "Corporate giving and equipment donations." },
+     { "title": "Media", "text": "Sharing content and co-productions." },
+     { "title": "NGOs", "text": "Complementary activities." }
+    ]
+   },
+   {
+    "title": "Let's discuss your project"
+   }
+  ]
+ },
+ "soutenir/parrainage": {
+  "crumb": "Sponsorship",
+  "hero": {
+   "eyebrow": "Support us",
+   "title": "Sponsor a media outlet",
+   "text": "Provide ongoing support to a media outlet or journalist."
+  },
+  "blocks": [
+   {
+    "title": "How sponsorship works",
+    "items": [
+     { "title": "Choose", "text": "A radio station, journalist or piece of equipment." },
+     { "title": "Make a commitment", "text": "Choose a duration and amount that work for you." },
+     { "title": "Stay up to date", "text": "Receive regular reports and testimonies." }
+    ]
+   },
+   {
+    "title": "Sponsorship options",
+    "items": [
+     { "title": "Sponsor a radio station", "text": "Support a community radio station.", "tag": "Option 1" },
+     { "title": "Sponsor a journalist", "text": "Support a displaced reporter.", "tag": "Option 2" },
+     { "title": "Sponsor equipment", "text": "Fund reporting equipment.", "tag": "Option 3" }
+    ]
+   },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "partenaires": {
+  "crumb": "Partners",
+  "hero": {
+   "eyebrow": "Partners",
+   "title": "Working together",
+   "text": "Organisations, foundations and media working to defend freedom of information."
+  },
+  "blocks": [
+   {
+    "title": "Our partners",
+    "paragraphs": [
+     "The organisations, foundations and media supporting the programme will be featured here."
+    ]
+   },
+   {
+    "title": "Join us",
+    "text": "Become a programme partner.",
+    "label": "Become a partner"
+   }
+  ]
+ },
+ "equipe": {
+  "crumb": "Team",
+  "hero": {
+   "eyebrow": "Team",
+   "title": "The people behind the programme",
+   "text": "A committed team supporting journalists and media."
+  },
+  "blocks": [
+   {
+    "title": "Our team",
+    "paragraphs": [
+     "The programme team will be introduced soon."
+    ]
+   },
+   {
+    "title": "Would you like to contribute?",
+    "text": "Get in touch to share your skills.",
+    "label": "Contact us"
+   }
+  ]
+ },
+ "campagnes": {
+  "crumb": "Campaigns",
+  "hero": {
+   "eyebrow": "Campaigns",
+   "title": "Campaigns and public actions",
+   "text": "Our awareness-raising and fundraising campaigns."
+  },
+  "blocks": [
+   {
+    "title": "Current campaigns",
+    "paragraphs": [
+     "There are no campaigns at the moment. Details of future initiatives will be shared here."
+    ]
+   },
+   {
+    "title": "Sign our petitions",
+    "text": "Make the voices of journalists and media in Eastern DR Congo heard.",
+    "label": "View petitions"
+   },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
  "direct": {
   "crumb": "Live",
   "hero": {
@@ -96,5 +746,174 @@
     "href": "/newsletter"
    }
   ]
+ },
+ "galerie": {
+  "crumb": "Gallery",
+  "hero": {
+   "eyebrow": "Gallery",
+   "title": "Photos and videos",
+   "text": "Journalists and media at work, in pictures."
+  },
+  "blocks": [
+   {
+    "title": "Gallery coming soon",
+    "paragraphs": [
+     "Programme photos and videos will be published here, with respect for everyone's safety and consent."
+    ]
+   },
+   {
+    "title": "Help us protect those who keep us informed",
+    "text": "Your support helps fund emergency aid, equipment and training.",
+    "label": "Support the programme"
+   }
+  ]
+ },
+ "presse": {
+  "crumb": "Press",
+  "hero": {
+   "eyebrow": "Press",
+   "title": "Press room",
+   "text": "Press releases, media kit and press contact."
+  },
+  "blocks": [
+   {
+    "title": "Press releases and media kit",
+    "paragraphs": [
+     "Programme press releases, logos and visuals will be available here."
+    ]
+   },
+   {
+    "title": "Press contact",
+    "items": [
+     { "title": "Press contact", "text": "Contact us through the Contact page and tell us which outlet you represent." },
+     { "title": "Interview requests", "text": "Contact us with your media outlet and deadline." }
+    ]
+   }
+  ]
+ },
+ "faq": {
+  "crumb": "FAQ",
+  "hero": {
+   "eyebrow": "FAQ",
+   "title": "Frequently asked questions",
+   "text": "Answers to the questions we are asked most often."
+  },
+  "blocks": [
+   {
+    "items": [
+     { "q": "Who can request support?", "a": "Congolese journalists and media outlets affected by armed conflict and humanitarian crises in Eastern DR Congo." },
+     { "q": "Is my support request confidential?", "a": "Yes. You can write without an account, share only the necessary information and choose a secure contact channel." },
+     { "q": "How can I support the programme?", "a": "Through a donation, a partnership or by sponsoring a media outlet." },
+     { "q": "Who runs Eastern Congo Media Relief?", "a": "The programme is led by Media for Development." },
+     { "q": "How can I see how donations are used?", "a": "Public reports and indicators are published on the Transparency page." },
+     { "q": "Can I offer my skills?", "a": "Yes. Get in touch through the Contact page." },
+     { "q": "Which languages is the website available in?", "a": "French and English." },
+     { "q": "How can I track my request?", "a": "Use your anonymous tracking number on the request tracking page." }
+    ]
+   },
+   {
+    "title": "Are you a journalist or media manager?",
+    "text": "Your request is confidential and no account is required.",
+    "label": "Request support"
+   }
+  ]
+ },
+ "contact": {
+  "crumb": "Contact",
+  "hero": {
+   "eyebrow": "Contact",
+   "title": "Get in touch",
+   "text": "A question, partnership or offer of support? Write to us."
+  },
+  "blocks": [
+   {
+    "title": "Contact details",
+    "items": [
+     { "title": "Email", "text": "contact@your-domain.org" },
+     { "title": "Address", "text": "Address to be provided" },
+     { "title": "Social media", "text": "Links to be provided" }
+    ]
+   },
+   {
+    "title": "Write to us"
+   }
+  ]
+ },
+ "newsletter": {
+  "crumb": "Newsletter",
+  "hero": {
+   "eyebrow": "Newsletter",
+   "title": "Stay informed",
+   "text": "Receive programme updates and stories from the field."
+  },
+  "blocks": [
+   {},
+   {
+    "title": "Our commitment",
+    "paragraphs": [
+     "A regular newsletter, with no spam. You can unsubscribe at any time."
+    ]
+   }
+  ]
+ },
+ "mentions-legales": {
+  "crumb": "Legal notice",
+  "hero": {
+   "eyebrow": "Legal information",
+   "title": "Legal notice",
+   "text": "Draft version, to be approved by Media for Development."
+  },
+  "blocks": [
+   {
+    "paragraphs": [
+     "Website publisher: to be provided (Media for Development).",
+     "Publication director: to be provided.",
+     "Web host: to be provided.",
+     "Contact: contact@your-domain.org"
+    ]
+   }
+  ]
+ },
+ "conditions": {
+  "crumb": "Terms of use",
+  "hero": {
+   "eyebrow": "Legal information",
+   "title": "Terms of use",
+   "text": "Draft version, to be approved by Media for Development."
+  },
+  "blocks": [
+   {
+    "paragraphs": [
+     "Website access: the website is freely accessible. The publisher may change or suspend access at any time, including for maintenance or security reasons.",
+     "Intellectual property: content is protected; reuse requires permission.",
+     "Liability: information is provided for guidance only."
+    ]
+   }
+  ]
+ },
+ "confidentialite": {
+  "crumb": "Privacy and data protection",
+  "hero": {
+   "eyebrow": "Legal information",
+   "title": "Privacy and data protection",
+   "text": "Draft version, to be approved by Media for Development."
+  },
+  "blocks": [
+   {
+    "paragraphs": [
+     "Data collected: only the information you provide. No account is needed to request support.",
+     "Protection: personal information in a request is encrypted before storage and is accessible to a small number of named people.",
+     "Analytics: no advertising tracking. No personal data is published."
+    ]
+   }
+  ]
+ },
+ "plan-du-site": {
+  "crumb": "Sitemap",
+  "hero": {
+   "eyebrow": "Navigation",
+   "title": "Sitemap",
+   "text": "All pages on the website."
+  }
  }
 }

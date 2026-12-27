@@ -8,6 +8,7 @@ import LocaleSwitcher from "./LocaleSwitcher";
 
 export default async function Header() {
   const t = await getTranslations("nav");
+  const ui = await getTranslations("ui");
   const pages = getPages(await getLocale());
   const live = liveNow(pages);
   const label = (k: string) => (k === "aide" ? t("aid") : labelOf(pages[k]));
@@ -17,7 +18,7 @@ export default async function Header() {
         <Link href="/" aria-label="Eastern Congo Media Relief" className="shrink-0 rounded-md bg-white px-2 py-1">
           <Image src="/logo.jpg" alt="Eastern Congo Media Relief" width={170} height={40} unoptimized priority className="h-9 w-auto sm:h-10" />
         </Link>
-        <nav className="hidden items-center gap-4 whitespace-nowrap text-sm font-medium xl:flex" aria-label="Navigation principale">
+        <nav className="hidden items-center gap-4 whitespace-nowrap text-sm font-medium xl:flex" aria-label={ui("primaryNavigation")}>
           {PRIMARY.map((k) => <Link key={k} href={`/${k}`} className="shrink-0 hover:text-brand">{label(k)}</Link>)}
           <details className="relative">
             <summary className="cursor-pointer list-none whitespace-nowrap hover:text-brand">{t("more")} ▾</summary>

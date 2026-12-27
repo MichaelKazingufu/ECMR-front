@@ -48,8 +48,8 @@ export function cleanData<T extends Record<string, unknown>>(data: T): Partial<T
 }
 
 // format date from ISO to more readable date
-export function dateFormater(date: string | Date){
-    return new Intl.DateTimeFormat("en-GB", {
+export function dateFormater(date: string | Date, locale = "en-GB"){
+    return new Intl.DateTimeFormat(locale, {
         day: "2-digit",
         month: "short",
         year: "numeric",
