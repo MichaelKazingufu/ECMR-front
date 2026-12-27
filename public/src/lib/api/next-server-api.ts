@@ -5,8 +5,9 @@ const API_URL = process.env.NEXT_PUBLIC_BACKEND_URL
 
 export const getActualites = async ()=>{
     try {
-        const response = await fetch(`${API_URL}/blogs/all/ACTUALITE`)
-        console.log('actualites ',response)
+        const response = await fetch(`${API_URL}/blogs/all/ACTUALITE`,{
+            cache: "no-store",
+        })
 
         if(!response.ok){
             notFound()
@@ -20,7 +21,9 @@ export const getActualites = async ()=>{
 
 export const getHistoires = async ()=>{
     try {
-        const response = await fetch(`${API_URL}/blogs/all/HISTOIRE`)
+        const response = await fetch(`${API_URL}/blogs/all/HISTOIRE`,{
+            cache: "no-store",
+        })
 
         if(!response.ok){
             notFound()
@@ -78,7 +81,8 @@ export const getDownloadUrl = async (id: string)=>{
 export const getRapports = async (): Promise<ReportDocument[]>=>{
     try {
         const response = await fetch(`${API_URL}/rapports`,{
-            credentials: 'include'
+            credentials: 'include',
+            cache: "no-store"
         })
 
         if(!response.ok){
