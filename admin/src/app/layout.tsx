@@ -9,8 +9,8 @@ import NextTopLoader from "nextjs-toploader"
 import { Toaster } from "sonner";
 
 export const metadata: Metadata = {
-  title: "Mobile Car Wash Express | Le lavage auto vient à vous",
-  description: "Commandez votre lavage auto depuis l'application et suivez votre laveur jusqu'à votre adresse.",
+  title: "Eastern Congo Media Relief",
+  description: "tous les media de l'est de la RDC",
 };
 
 export default function RootLayout({
