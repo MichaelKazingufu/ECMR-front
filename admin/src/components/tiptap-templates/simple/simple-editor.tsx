@@ -13,10 +13,12 @@ import { Typography } from "@tiptap/extension-typography"
 import { Highlight } from "@tiptap/extension-highlight"
 import { Subscript } from "@tiptap/extension-subscript"
 import { Superscript } from "@tiptap/extension-superscript"
+import { Color, TextStyle } from '@tiptap/extension-text-style'
 import { Selection } from "@tiptap/extensions"
 import Youtube from '@tiptap/extension-youtube'
 
 // --- UI Primitives ---
+import { TextColorPopover } from "@/components/tiptap-ui/text-color-popover/text-color-popover"
 import { Button } from "@/components/tiptap-ui-primitive/button"
 import { Spacer } from "@/components/tiptap-ui-primitive/spacer"
 import {
@@ -114,6 +116,7 @@ const MainToolbarContent = ({
         <MarkButton type="strike" />
         <MarkButton type="code" />
         <MarkButton type="underline" />
+        <TextColorPopover />
 
         {!isMobile ? (
           <ColorHighlightPopover />
@@ -233,6 +236,8 @@ export function SimpleEditor({
       Superscript,
       Subscript,
       Selection,
+      TextStyle,
+      Color,
 
       Youtube.configure({
         width: 640,
