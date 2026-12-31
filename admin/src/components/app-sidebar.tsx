@@ -55,7 +55,7 @@ const data = {
       items: [
         {
           title: "Tableau de bord",
-          url: "/dashboard",
+          url: "/",
           icon: LayoutPanelLeft,
           color: 'text-purple-900'
         },

@@ -91,56 +91,56 @@ export default function Page() {
             <StatCard
               label="Total Users"
               value={data?.totalUsers ?? 0}
-              href="/admin/users"
+              href="/settings"
               icon={<Users className="size-5" />}
               accent="bg-primary/10 text-primary"
             />
             <StatCard
               label="Active Admins"
               value={data?.admins ?? 0}
-              href="/admin/users"
+              href="/settings"
               icon={<ShieldCheck className="size-5" />}
               accent="bg-chart-1/10 text-chart-1"
             />
             <StatCard
               label="Histoires"
               value={data?.stories ?? 0}
-              href="/admin/posts"
+              href="/histoires"
               icon={<BookOpen className="size-5" />}
               accent="bg-chart-2/10 text-chart-2"
             />
             <StatCard
               label="Actualites"
               value={data?.news ?? 0}
-              href="/admin/posts"
+              href="/actualites"
               icon={<BookOpen className="size-5" />}
               accent="bg-chart-3/10 text-chart-3"
             />
             <StatCard
               label="Videos"
               value={data?.videoPosts ?? 0}
-              href="/admin/posts"
+              href="/actualites"
               icon={<Heart className="size-5" />}
               accent="bg-chart-4/10 text-chart-4"
             />
             <StatCard
               label="Ressources"
               value={data?.reports ?? 0}
-              href="/admin/rapport"
+              href="/ressources"
               icon={<File className="size-5" />}
               accent="bg-chart-5/10 text-chart-5"
             />
             <StatCard
               label="Categories"
               value={data?.categories ?? 0}
-              href="/admin/categories"
+              href="/categories"
               icon={<Handshake className="size-5" />}
               accent="bg-primary/10 text-primary"
             />
             <StatCard
               label="Subscribers"
               value={data?.subscribers ?? 0}
-              href="/admin/news"
+              href="/settings"
               icon={<Users className="size-5" />}
               accent="bg-chart-2/10 text-chart-2"
             />
