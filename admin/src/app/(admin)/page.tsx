@@ -175,7 +175,7 @@ export default function Page() {
             Actualités
           </Link>
           <Link
-            href="/clients"
+            href="/ressources"
             className="inline-flex h-9 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-border bg-background px-3 text-xs font-medium text-foreground transition-colors hover:border-primary/30 hover:bg-accent focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2"
           >
             <Users className="size-4" />
