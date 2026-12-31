@@ -77,50 +77,6 @@ export function SiteHeader() {
         <div className="flex w-full items-center gap-1 px-4 py-3 lg:gap-2 lg:px-6">
           <SidebarTrigger className="-ml-1" />
           <div className="ml-auto flex items-center gap-4">
-            <DropdownMenu>
-              <DropdownMenuTrigger asChild>
-                <Button
-                  type="button"
-                  variant="ghost"
-                  size="icon"
-                  className="relative h-8 w-8 rounded-lg border border-transparent bg-transparent p-0 hover:bg-accent"
-                >
-                  <span className="absolute right-1.5 top-1.5 h-2.5 w-2.5 rounded-full border-2 border-background bg-red-500" />
-                  <BellIcon className="h-4 w-4" />
-                </Button>
-              </DropdownMenuTrigger>
-              <DropdownMenuContent
-                className="w-(--radix-dropdown-menu-trigger-width) min-w-56 p-4 rounded-lg"
-                align="end"
-                sideOffset={4}
-              >
-                  <div className="text-xs mb-4">Notifications</div>
-                {[...Array(3)].map((_, i)=>(
-                  <div key={i}>
-                    <DropdownMenuLabel  className="p-0 mb-2 font-normal">
-                      <div className="flex items-center gap-2 px-1 py-1.5 text-left text-sm">
-                        <div className="h-6 w-8 rounded-lg">
-                          <Avatar className="w-7 h-7">
-                            <AvatarImage
-                              className="grayscale"
-                              src={avatar.src}/>
-                            <AvatarFallback>MK</AvatarFallback>  
-                          </Avatar>
-                        </div>
-                        <div className="grid flex-1 text-left leading-tight">
-                          <span className="truncate text-[10px]">Mike kaz</span>
-                          <span className="text-muted-foreground truncate text-[8px]">
-                            bkmichal@gmail.com
-                          </span>
-                        </div>
-                        <div className="h-1.5 w-1.5 bg-green-500 rounded-full"/>
-                      </div>
-                    </DropdownMenuLabel>
-                    
-                  </div>
-                ))}
-              </DropdownMenuContent>
-            </DropdownMenu> 
             <ModeToggle />
             <DropdownMenu>
               <DropdownMenuTrigger asChild>
