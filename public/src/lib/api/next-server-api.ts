@@ -8,7 +8,6 @@ export const getActualites = async ()=>{
         const response = await fetch(`${API_URL}/blogs/all/ACTUALITE`,{
             cache: "no-store",
         })
-        console.log(response)
 
         if(!response.ok){
             notFound()

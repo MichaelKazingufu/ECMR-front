@@ -18,7 +18,7 @@ export default function LocaleSwitcher() {
           lang={l}
           aria-pressed={l === locale}
           onClick={() => router.replace(pathname, { locale: l })}
-          className={`px-3 py-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand ${l === locale ? "bg-brand text-white" : "text-muted hover:text-brand"}`}
+          className={`px-2 py-1.5 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand sm:px-3 ${l === locale ? "bg-brand text-white" : "text-muted hover:text-brand"}`}
         >
           {l.toUpperCase()}
         </button>

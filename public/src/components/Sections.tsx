@@ -2,7 +2,7 @@ import { getLocale, getTranslations } from "next-intl/server";
 import { Link } from "@/i18n/navigation";
 import { AXES } from "@/lib/nav";
 import { getPages, liveNow } from "@/lib/content";
-import { Icon, LiveDot } from "./Icons";
+import { Icon } from "./Icons";
 
 type Item = { t: string; d: string };
 const card = "rounded-2xl border border-line bg-card p-6 shadow-sm transition hover:-translate-y-1 hover:shadow-md";
@@ -11,7 +11,6 @@ const btnAlert = "rounded-full bg-alert px-6 py-3 font-semibold text-white shado
 export async function Hero() {
   const t = await getTranslations("hero");
   const stats = t.raw("stats") as { v: string; l: string }[];
-  const live = liveNow(getPages(await getLocale()));
   return (
     <section className="bg-gradient-to-br from-brand-dark via-brand-dark to-brand-navy text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-16 sm:py-24 lg:grid-cols-5 lg:items-center">
@@ -24,15 +23,14 @@ export async function Hero() {
           <p className="mt-5 max-w-2xl text-lg text-white/85">{t("text")}</p>
           <div className="mt-8 flex flex-wrap gap-3">
             <Link href="/soutenir" className={btnAlert}>{t("ctaDonate")}</Link>
-            <Link href="/direct" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3 font-extrabold uppercase tracking-wide text-brand-navy shadow-lg hover:bg-white/90 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50"><LiveDot live={live} />{t("ctaLive")}</Link>
             <Link href="/aide" className="rounded-full border-2 border-white/70 px-6 py-3 font-semibold hover:bg-white/10 focus:outline-none focus-visible:ring-4 focus-visible:ring-white/50">{t("ctaAid")}</Link>
           </div>
         </div>
         <dl className="grid grid-cols-3 gap-3 text-center lg:col-span-2 lg:grid-cols-1">
           {stats.map((s) => (
-            <div key={s.l} className="rounded-2xl bg-white/10 p-4 ring-1 ring-white/20">
+            <div key={s.l} className="min-w-0 rounded-2xl bg-white/10 p-4 ring-1 ring-white/20">
               <dt className="text-xs uppercase tracking-wide text-white/75">{s.l}</dt>
-              <dd className="text-3xl font-extrabold">{s.v}</dd>
+              <dd className="break-words text-xl font-extrabold sm:text-3xl">{s.v}</dd>
             </div>
           ))}
         </dl>

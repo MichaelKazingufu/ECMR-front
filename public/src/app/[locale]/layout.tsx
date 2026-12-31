@@ -6,7 +6,6 @@ import { routing } from "@/i18n/routing";
 import { SITE_URL } from "@/lib/seo";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import LiveFab from "@/components/LiveFab";
 import "../globals.css";
 
 export function generateStaticParams() {
@@ -54,7 +53,6 @@ export default async function LocaleLayout({ children, params }: { children: Rea
           <Header />
           <main id="contenu">{children}</main>
           <Footer />
-          <LiveFab />
         </NextIntlClientProvider>
       </body>
     </html>
